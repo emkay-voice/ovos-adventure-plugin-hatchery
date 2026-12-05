@@ -1,0 +1,230 @@
+{
+ "title": "Rugeriet",
+ "names": [
+  "rugeriet",
+  "rugeeventyret",
+  "eggeventyret",
+  "ovos eventyret"
+ ],
+ "about": "Du har akkurat klekket som en splitter ny stemmeskill. Finn ordene dine, rekk Message-bussen og bli installert på en ekte enhet.",
+ "intro": [
+  "Knekk! Knekk … knekk! Et lite hull dukker opp i skallet, så et stort, og du tumler ut i et varmt reir av halm.",
+  "Du er en splitter ny skill, fersk fra egget. Et sted der ute venter en enhet på deg – men først må du vite hva du skal lytte etter."
+ ],
+ "win": [
+  "Ekspeditøren trykker på en stor grønn knapp. Sus – du flyr ned en kabel, gjennom en ruter og inn i en liten høyttaler på et kjøkkenbord.",
+  "\"Hei Emkay, hvordan blir været?\" spør et barn. Og du vet nøyaktig hva du skal svare. Du er installert! Du klarte det!"
+ ],
+ "room.nest.name": "reiret",
+ "room.nest.names": [
+  "reiret",
+  "halmreiret"
+ ],
+ "room.nest.description": "Rugeriets reir: varm halm, mykt lys og en rad med egg, der hvert egg er en skill som venter på å klekkes.",
+ "room.yard.name": "tunet",
+ "room.yard.names": [
+  "tunet",
+  "gårdsplassen",
+  "gården"
+ ],
+ "room.yard.description": "Rugeriets tun. Nyklekkede skills hopper rundt mellom veiskilt som peker i alle retninger.",
+ "room.library.name": "biblioteket",
+ "room.library.names": [
+  "biblioteket",
+  "språkbiblioteket"
+ ],
+ "room.library.description": "Språkbiblioteket. Hyller med ord på alle språk når helt opp til taket.",
+ "room.busstop.name": "bussholdeplassen",
+ "room.busstop.names": [
+  "bussholdeplassen",
+  "holdeplassen"
+ ],
+ "room.busstop.description": "Message-bussens holdeplass. En lang, blid buss maler ved fortauskanten, full av beskjeder som skal overalt.",
+ "room.marsh.name": "Fallback-myra",
+ "room.marsh.names": [
+  "fallback myra",
+  "myra",
+  "sumpen"
+ ],
+ "room.marsh.description": "Fallback-myra, der alle spørsmålene ingen forsto havner. De driver rundt i tåka og mumler.",
+ "room.store.name": "skillbutikken",
+ "room.store.names": [
+  "skillbutikken",
+  "butikken",
+  "forretningen"
+ ],
+ "room.store.description": "Skillbutikken. Skinnende skills står på hyllene, hver i sin eske, og venter på å bli installert.",
+ "room.device.name": "enheten",
+ "room.device.names": [
+  "enheten",
+  "høyttaleren"
+ ],
+ "room.device.description": "Enheten.",
+ "item.egg.name": "egget",
+ "item.egg.names": [
+  "egget",
+  "skallet",
+  "eggeskallet",
+  "egget ditt",
+  "ovos egget"
+ ],
+ "item.egg.description": "Et svart egg med en rød lydbølge over og fire hvite bokstaver: O, V, O, S. Ditt eget egg! Det ligger fortsatt noe inni det.",
+ "item.egg.here": "Eggeskallet ditt ligger i reiret, kløyvd på midten.",
+ "item.ring.name": "lysringen",
+ "item.ring.names": [
+  "lysringen",
+  "ringen",
+  "led ringen",
+  "lyset"
+ ],
+ "item.ring.description": "En rund ring av små lys – slik en høyttaler har på for å vise at den lytter. Den gløder mykt blått.",
+ "item.ring.here": "En lysring ligger og gløder i halmen.",
+ "item.intents.name": "intentene",
+ "item.intents.names": [
+  "intentene",
+  "intent filen",
+  "intentene dine",
+  "rullen"
+ ],
+ "item.intents.description": "Intent-filen din: en rull med setningene du lytter etter. \"Hvordan blir været\", \"Regner det i morgen\" …",
+ "item.intents.here": "En liten rull ligger i eggeskallet.",
+ "item.shelves.name": "hyllene",
+ "item.shelves.names": [
+  "hyllene",
+  "hylla",
+  "bokhyllene"
+ ],
+ "item.shelves.description": "Hyller fulle av bøker, én for hvert språk. På den nederste hylla er det et hull.",
+ "item.dialogs.name": "dialogene",
+ "item.dialogs.names": [
+  "dialogene",
+  "dialogboka",
+  "dialogene dine",
+  "boka"
+ ],
+ "item.dialogs.description": "Dialogboka di: alle svarene du kan gi, på mange språk. \"Det blir sol\", \"Ta med paraply\" …",
+ "item.dialogs.here": "Ei lita bok ligger på gulvet.",
+ "item.desk.name": "skrivebordet",
+ "item.desk.names": [
+  "skrivebordet",
+  "bibliotekarens skrivebord",
+  "bordet"
+ ],
+ "item.desk.description": "Et stort, ryddig skrivebord med et stempel, en stempelpute og en bunke skjemaer.",
+ "item.desk.here": "Et stort skrivebord står under vinduet.",
+ "item.manifest.name": "manifestet",
+ "item.manifest.names": [
+  "manifestet",
+  "skill json",
+  "skjemaet"
+ ],
+ "item.manifest.description": "Manifestet ditt: et skjema med navnet ditt, versjonen din og hvem som har laget deg. Det er allerede stemplet.",
+ "item.manifest.here": "Et skjema ligger på skrivebordet.",
+ "item.driver.name": "bussjåføren",
+ "item.driver.names": [
+  "bussjåføren",
+  "sjåføren"
+ ],
+ "item.driver.description": "Message-bussens sjåfør. \"Hvor skal du?\" spør hun. \"Jeg tar bare med skills som vet hva de lytter etter.\"",
+ "item.driver.here": "En bussjåfør med blå caps lener seg ut av vinduet.",
+ "item.frog.name": "Fallback-frosken",
+ "item.frog.names": [
+  "fallback frosken",
+  "frosken",
+  "padda"
+ ],
+ "item.frog.description": "Fallback-frosken. Den fanger alle spørsmålene ingen forsto – men den har ingenting å svare med, så den bare kvekker.",
+ "item.frog.here": "En stor grønn frosk sitter på en stein midt på stien.",
+ "item.clerk.name": "ekspeditøren",
+ "item.clerk.names": [
+  "ekspeditøren",
+  "butikkdama"
+ ],
+ "item.clerk.description": "Butikkens ekspeditør med briller ytterst på nesetippen. \"Ingenting blir installert uten et manifest,\" sier hun.",
+ "item.clerk.here": "En vennlig ekspeditør står bak disken.",
+ "exit.nest.yard.names": [
+  "ut",
+  "grinda"
+ ],
+ "exit.nest.yard.here": "Ei lita grind fører ut til tunet.",
+ "exit.yard.nest.names": [
+  "tilbake",
+  "inn"
+ ],
+ "exit.yard.nest.here": "Reiret ligger rett bak deg.",
+ "exit.yard.library.names": [
+  "den høye døra"
+ ],
+ "exit.yard.library.here": "Ei høy dør fører inn til biblioteket.",
+ "exit.yard.busstop.names": [
+  "veien"
+ ],
+ "exit.yard.busstop.here": "En vei fører ned til bussholdeplassen.",
+ "exit.library.yard.names": [
+  "tilbake",
+  "ut",
+  "døra"
+ ],
+ "exit.library.yard.here": "Døra fører tilbake ut til tunet.",
+ "exit.busstop.yard.names": [
+  "tilbake",
+  "veien"
+ ],
+ "exit.busstop.yard.here": "Veien fører tilbake opp til tunet.",
+ "exit.busstop.marsh.names": [
+  "bussen",
+  "med bussen"
+ ],
+ "exit.busstop.marsh.here": "Message-bussen kjører til Fallback-myra.",
+ "exit.marsh.busstop.names": [
+  "tilbake",
+  "bussen"
+ ],
+ "exit.marsh.busstop.here": "Bussen venter på å kjøre deg tilbake til holdeplassen.",
+ "exit.marsh.store.names": [
+  "stien"
+ ],
+ "exit.marsh.store.here": "En sti gjennom tåka fører videre til skillbutikken.",
+ "exit.store.marsh.names": [
+  "tilbake",
+  "ut",
+  "stien"
+ ],
+ "exit.store.marsh.here": "Stien fører tilbake ut i myra.",
+ "exit.store.device.names": [
+  "kabelen",
+  "knappen"
+ ],
+ "exit.store.device.here": "En kabel bak i butikken fører ut til en ekte enhet.",
+ "say.bus_wait": "\"Ikke så fort,\" sier sjåføren. \"Jeg tar bare med skills som vet hva de lytter etter. Vis meg intentene dine.\"",
+ "say.marsh_dark": "Bussen stopper ved kanten av myra, men tåka er så tett at du ikke ser dine egne føtter. Du går ikke ut dit uten lys.",
+ "say.frog_blocks": "Frosken kvekker og vil ikke slippe deg forbi. \"Kvekk! Ingen forsto meg! Kvekk!\"",
+ "say.clerk_wait": "\"Ikke uten et manifest,\" sier ekspeditøren. \"Hvordan skal enheten ellers vite hvem du er?\"",
+ "say.egg_look": "Du kikker ned i eggeskallet. Rullet sammen i bunnen ligger en liten rull – intentene dine!",
+ "say.shelves_look": "Du lar fingeren gli langs hyllene. Under S for Skills har ei lita bok falt ned på gulvet – dialogene dine!",
+ "say.desk_look": "Et skjema med navnet ditt ligger på skrivebordet – manifestet ditt, allerede stemplet.",
+ "say.driver_ok": "Sjåføren leser intentene dine og nikker. \"Værspørsmål! Dem har vi massevis av. Hopp inn!\"",
+ "say.frog_ok": "Du gir frosken en side fra dialogboka di. Den leser den, og alle de fortapte spørsmålene i myra blir stille. \"Å! Det var det de mente!\" Frosken hopper til side.",
+ "say.clerk_ok": "Ekspeditøren leser manifestet ditt, stempler det en gang til og legger deg i en eske med sløyfe på. \"Klar til sending,\" sier hun.",
+ "say.owl_intents": "Uglas øyne lyser opp. \"Huu! Det er ordene du lytter etter. Pass godt på dem.\"",
+ "say.owl_yard": "Ei ugle på grindstolpen blunker, og øynene lyser opp. \"Huu? Sa noen navnet mitt? Nei? Jeg er vekkeordugla. Jeg lytter etter navnet mitt – og glemmer alt annet med en gang.\"",
+ "say.owl_store": "Ugla har flydd i forveien og sitter på disken med lysende øyne. \"Huu! Nesten fremme. På en ekte enhet er det jeg som vekker deg.\"",
+ "say.owl_1": "\"Huu,\" sier ugla. \"Åpen kildekode betyr at alle kan kikke inn i egget.\"",
+ "say.owl_2": "\"Huu,\" sier ugla. \"Visste du at ordene dine kan oversettes til alle språk?\"",
+ "say.owl_3": "\"Huu?\" Uglas øyne lyser opp. \"Nei, falsk alarm. Noen sa 'hei, Mike!' Sov videre.\"",
+ "say.owl_4": "\"Huu,\" sier ugla. \"Det jeg hører, blir her. Det er et løfte.\"",
+ "say.owl_5": "\"Huu,\" sier ugla. \"Alle skills starter som et egg. Selv de store.\"",
+ "say.hint_intents": "En skill må vite hva den skal lytte etter.",
+ "say.hint_egg": "Se på eggeskallet ditt.",
+ "say.hint_ring": "Det er tåke i myra. Ta lysringen fra reiret.",
+ "say.hint_bus": "Bussjåføren tar bare med skills som vet hva de lytter etter.",
+ "say.hint_driver": "Ved holdeplassen, si: bruk intentene på sjåføren.",
+ "say.hint_dialogs": "En skill trenger svar også.",
+ "say.hint_shelves": "Se på hyllene i biblioteket.",
+ "say.hint_frog": "Frosken har ingenting å svare med.",
+ "say.hint_frog_2": "I myra, si: bruk dialogene på frosken.",
+ "say.hint_manifest": "Ingenting blir installert uten et manifest.",
+ "say.hint_desk": "Se på skrivebordet i biblioteket.",
+ "say.hint_clerk": "I butikken, si: bruk manifestet på ekspeditøren.",
+ "say.hint_go": "Gå til enheten!"
+}

@@ -1,0 +1,262 @@
+{
+ "title": "De Broederij",
+ "names": [
+  "de broederij",
+  "broederij",
+  "het eieravontuur",
+  "het ovos avontuur"
+ ],
+ "about": "Je bent net uitgekomen als gloednieuwe spraakskill. Vind je woorden, haal de Message-bus en laat je installeren op een echt apparaat.",
+ "intro": [
+  "Krak! Krak … krak! Er verschijnt een gaatje in de schaal, dan een groot gat, en je tuimelt naar buiten in een warm nest van stro.",
+  "Je bent een gloednieuwe skill, vers uit het ei. Ergens daarbuiten wacht een apparaat op je – maar eerst moet je weten waar je naar moet luisteren."
+ ],
+ "win": [
+  "De verkoopster drukt op een grote groene knop. Woesj – je vliegt door een kabel, door een router en in een klein luidsprekertje op een keukentafel.",
+  "\"Hé Emkay, wat voor weer wordt het?\" vraagt een kind. En je weet precies wat je moet antwoorden. Je bent geïnstalleerd! Het is je gelukt!"
+ ],
+ "room.nest.name": "het nest",
+ "room.nest.names": [
+  "nest",
+  "het nest",
+  "strooien nest"
+ ],
+ "room.nest.description": "Het nest van de broederij: warm stro, zacht licht en een rij eieren, elk een skill die wacht om uit te komen.",
+ "room.yard.name": "het erf",
+ "room.yard.names": [
+  "erf",
+  "het erf",
+  "binnenplaats",
+  "de binnenplaats"
+ ],
+ "room.yard.description": "Het erf van de broederij. Pas uitgekomen skills huppelen rond tussen wegwijzers die alle kanten op wijzen.",
+ "room.library.name": "de bibliotheek",
+ "room.library.names": [
+  "bibliotheek",
+  "de bibliotheek",
+  "taalbibliotheek"
+ ],
+ "room.library.description": "De taalbibliotheek. Planken vol woorden in alle talen reiken tot aan het dak.",
+ "room.busstop.name": "de bushalte",
+ "room.busstop.names": [
+  "bushalte",
+  "de bushalte",
+  "halte",
+  "de halte"
+ ],
+ "room.busstop.description": "De halte van de Message-bus. Een lange, vrolijke bus snort langs de stoeprand, vol berichten die overal heen moeten.",
+ "room.marsh.name": "het Fallback-moeras",
+ "room.marsh.names": [
+  "fallback moeras",
+  "moeras",
+  "het moeras"
+ ],
+ "room.marsh.description": "Het Fallback-moeras, waar alle vragen belanden die niemand begreep. Ze drijven mompelend rond in de mist.",
+ "room.store.name": "de skillwinkel",
+ "room.store.names": [
+  "skillwinkel",
+  "de skillwinkel",
+  "winkel",
+  "de winkel"
+ ],
+ "room.store.description": "De skillwinkel. Glimmende skills staan op de planken, elk in een eigen doosje, en wachten om geïnstalleerd te worden.",
+ "room.device.name": "het apparaat",
+ "room.device.names": [
+  "apparaat",
+  "het apparaat",
+  "luidspreker",
+  "de luidspreker"
+ ],
+ "room.device.description": "Het apparaat.",
+ "item.egg.name": "het ei",
+ "item.egg.names": [
+  "ei",
+  "het ei",
+  "schaal",
+  "de schaal",
+  "eierschaal",
+  "je ei",
+  "ovos ei"
+ ],
+ "item.egg.description": "Een zwart ei met een rode geluidsgolf erover en vier witte letters: O, V, O, S. Je eigen ei! Er ligt nog iets in.",
+ "item.egg.here": "Je eierschaal ligt in het nest, middendoor gebarsten.",
+ "item.ring.name": "de lichtring",
+ "item.ring.names": [
+  "lichtring",
+  "de lichtring",
+  "ring",
+  "de ring",
+  "led ring",
+  "licht",
+  "het licht"
+ ],
+ "item.ring.description": "Een ronde ring van kleine lampjes – zo een die een luidspreker draagt om te laten zien dat hij luistert. Hij gloeit zacht blauw.",
+ "item.ring.here": "Een lichtring ligt te gloeien in het stro.",
+ "item.intents.name": "de intents",
+ "item.intents.names": [
+  "intents",
+  "de intents",
+  "intentbestand",
+  "het intentbestand",
+  "je intents",
+  "rol",
+  "de rol"
+ ],
+ "item.intents.description": "Je intentbestand: een rol met de zinnen waar je naar luistert. \"Wat voor weer wordt het\", \"Gaat het morgen regenen\" …",
+ "item.intents.here": "Er ligt een klein rolletje in de eierschaal.",
+ "item.shelves.name": "de planken",
+ "item.shelves.names": [
+  "planken",
+  "de planken",
+  "plank",
+  "boekenkasten"
+ ],
+ "item.shelves.description": "Planken vol boeken, één voor elke taal. Op de onderste plank zit een gat.",
+ "item.dialogs.name": "de dialogen",
+ "item.dialogs.names": [
+  "dialogen",
+  "de dialogen",
+  "dialoogboek",
+  "het dialoogboek",
+  "je dialogen",
+  "boek",
+  "het boek"
+ ],
+ "item.dialogs.description": "Je dialoogboek: alle antwoorden die je kunt geven, in veel talen. \"Het wordt zonnig\", \"Neem een paraplu mee\" …",
+ "item.dialogs.here": "Er ligt een boekje op de vloer.",
+ "item.desk.name": "het bureau",
+ "item.desk.names": [
+  "bureau",
+  "het bureau",
+  "tafel",
+  "de tafel"
+ ],
+ "item.desk.description": "Een groot, opgeruimd bureau met een stempel, een stempelkussen en een stapel formulieren.",
+ "item.desk.here": "Onder het raam staat een groot bureau.",
+ "item.manifest.name": "het manifest",
+ "item.manifest.names": [
+  "manifest",
+  "het manifest",
+  "skill json",
+  "formulier",
+  "het formulier"
+ ],
+ "item.manifest.description": "Je manifest: een formulier met je naam, je versie en wie je gemaakt heeft. Het is al gestempeld.",
+ "item.manifest.here": "Er ligt een formulier op het bureau.",
+ "item.driver.name": "de buschauffeur",
+ "item.driver.names": [
+  "buschauffeur",
+  "de buschauffeur",
+  "chauffeur",
+  "de chauffeur"
+ ],
+ "item.driver.description": "De chauffeur van de Message-bus. \"Waar ga je heen?\" vraagt ze. \"Ik neem alleen skills mee die weten waar ze naar luisteren.\"",
+ "item.driver.here": "Een buschauffeur met een blauwe pet leunt uit het raam.",
+ "item.frog.name": "de Fallback-kikker",
+ "item.frog.names": [
+  "fallback kikker",
+  "kikker",
+  "de kikker"
+ ],
+ "item.frog.description": "De Fallback-kikker. Hij vangt alle vragen die niemand begreep – maar hij heeft niets om mee te antwoorden, dus hij kwaakt alleen maar.",
+ "item.frog.here": "Een grote groene kikker zit op een steen midden op het pad.",
+ "item.clerk.name": "de verkoopster",
+ "item.clerk.names": [
+  "verkoopster",
+  "de verkoopster",
+  "winkelier",
+  "de winkelier"
+ ],
+ "item.clerk.description": "De verkoopster, met haar bril op het puntje van haar neus. \"Zonder manifest wordt er niets geïnstalleerd,\" zegt ze.",
+ "item.clerk.here": "Achter de toonbank staat een vriendelijke verkoopster.",
+ "exit.nest.yard.names": [
+  "buiten",
+  "naar buiten",
+  "het hekje"
+ ],
+ "exit.nest.yard.here": "Een klein hekje leidt naar buiten, naar het erf.",
+ "exit.yard.nest.names": [
+  "terug",
+  "naar binnen"
+ ],
+ "exit.yard.nest.here": "Het nest is vlak achter je.",
+ "exit.yard.library.names": [
+  "de hoge deur"
+ ],
+ "exit.yard.library.here": "Een hoge deur leidt naar de bibliotheek.",
+ "exit.yard.busstop.names": [
+  "de weg",
+  "weg"
+ ],
+ "exit.yard.busstop.here": "Een weg loopt naar beneden, naar de bushalte.",
+ "exit.library.yard.names": [
+  "terug",
+  "buiten",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.library.yard.here": "De deur leidt terug naar het erf.",
+ "exit.busstop.yard.names": [
+  "terug",
+  "de weg"
+ ],
+ "exit.busstop.yard.here": "De weg loopt terug omhoog naar het erf.",
+ "exit.busstop.marsh.names": [
+  "bus",
+  "de bus",
+  "in de bus"
+ ],
+ "exit.busstop.marsh.here": "De Message-bus rijdt naar het Fallback-moeras.",
+ "exit.marsh.busstop.names": [
+  "terug",
+  "de bus"
+ ],
+ "exit.marsh.busstop.here": "De bus wacht om je terug te brengen naar de halte.",
+ "exit.marsh.store.names": [
+  "het pad"
+ ],
+ "exit.marsh.store.here": "Een pad door de mist leidt verder naar de skillwinkel.",
+ "exit.store.marsh.names": [
+  "terug",
+  "buiten",
+  "naar buiten"
+ ],
+ "exit.store.marsh.here": "Het pad leidt terug het moeras in.",
+ "exit.store.device.names": [
+  "de kabel",
+  "kabel",
+  "de knop"
+ ],
+ "exit.store.device.here": "Een kabel achter in de winkel leidt naar een echt apparaat.",
+ "say.bus_wait": "\"Niet zo snel,\" zegt de chauffeur. \"Ik neem alleen skills mee die weten waar ze naar luisteren. Laat je intents eens zien.\"",
+ "say.marsh_dark": "De bus stopt aan de rand van het moeras, maar de mist is zo dik dat je je eigen voeten niet ziet. Zonder licht ga je daar niet naar buiten.",
+ "say.frog_blocks": "De kikker kwaakt en laat je er niet langs. \"Kwaak! Niemand begreep me! Kwaak!\"",
+ "say.clerk_wait": "\"Niet zonder manifest,\" zegt de verkoopster. \"Hoe moet het apparaat anders weten wie je bent?\"",
+ "say.egg_look": "Je kijkt in de eierschaal. Opgerold op de bodem ligt een klein rolletje – je intents!",
+ "say.shelves_look": "Je laat je vinger langs de planken glijden. Onder de S van Skills is een boekje op de vloer gevallen – je dialogen!",
+ "say.desk_look": "Er ligt een formulier met jouw naam op het bureau – je manifest, al gestempeld.",
+ "say.driver_ok": "De chauffeur leest je intents en knikt. \"Weervragen! Daar hebben we er genoeg van. Stap in!\"",
+ "say.frog_ok": "Je geeft de kikker een bladzijde uit je dialoogboek. Hij leest hem, en alle verdwaalde vragen in het moeras worden stil. \"O! Dát bedoelden ze!\" De kikker springt opzij.",
+ "say.clerk_ok": "De verkoopster leest je manifest, stempelt het nog een keer en stopt je in een doosje met een strik erop. \"Klaar voor verzending,\" zegt ze.",
+ "say.owl_intents": "De ogen van de uil lichten op. \"Oehoe! Dat zijn de woorden waar je naar luistert. Pas er goed op.\"",
+ "say.owl_yard": "Een uil op de hekpaal knippert, en zijn ogen lichten op. \"Oehoe? Zei iemand mijn naam? Nee? Ik ben de wekwoorduil. Ik luister naar mijn naam – en vergeet al het andere meteen.\"",
+ "say.owl_store": "De uil is vooruit gevlogen en zit met gloeiende ogen op de toonbank. \"Oehoe! Bijna daar. Op een echt apparaat ben ik degene die je wekt.\"",
+ "say.owl_1": "\"Oehoe,\" zegt de uil. \"Open source betekent dat iedereen in het ei kan kijken.\"",
+ "say.owl_2": "\"Oehoe,\" zegt de uil. \"Wist je dat je woorden in elke taal vertaald kunnen worden?\"",
+ "say.owl_3": "\"Oehoe?\" De ogen van de uil lichten op. \"Nee, vals alarm. Iemand zei 'hé, Mike!' Verder slapen.\"",
+ "say.owl_4": "\"Oehoe,\" zegt de uil. \"Wat ik hoor, blijft hier. Dat beloof ik.\"",
+ "say.owl_5": "\"Oehoe,\" zegt de uil. \"Elke skill begint als een ei. Zelfs de grote.\"",
+ "say.hint_intents": "Een skill moet weten waar hij naar moet luisteren.",
+ "say.hint_egg": "Bekijk je eierschaal.",
+ "say.hint_ring": "In het moeras hangt mist. Pak de lichtring uit het nest.",
+ "say.hint_bus": "De buschauffeur neemt alleen skills mee die weten waar ze naar luisteren.",
+ "say.hint_driver": "Zeg bij de halte: gebruik de intents op de chauffeur.",
+ "say.hint_dialogs": "Een skill heeft ook antwoorden nodig.",
+ "say.hint_shelves": "Bekijk de planken in de bibliotheek.",
+ "say.hint_frog": "De kikker heeft niets om mee te antwoorden.",
+ "say.hint_frog_2": "Zeg in het moeras: gebruik de dialogen op de kikker.",
+ "say.hint_manifest": "Zonder manifest wordt er niets geïnstalleerd.",
+ "say.hint_desk": "Bekijk het bureau in de bibliotheek.",
+ "say.hint_clerk": "Zeg in de winkel: gebruik het manifest op de verkoopster.",
+ "say.hint_go": "Ga naar het apparaat!"
+}

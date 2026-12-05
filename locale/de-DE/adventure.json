@@ -1,0 +1,268 @@
+{
+ "title": "Die Brüterei",
+ "names": [
+  "die brüterei",
+  "brüterei",
+  "das eierabenteuer",
+  "das ovos abenteuer"
+ ],
+ "about": "Du bist gerade als brandneuer Sprach-Skill geschlüpft. Finde deine Wörter, erwische den Message-Bus und lass dich auf einem echten Gerät installieren.",
+ "intro": [
+  "Knack! Knack … knack! Ein kleines Loch erscheint in der Schale, dann ein großes, und du purzelst hinaus in ein warmes Nest aus Stroh.",
+  "Du bist ein brandneuer Skill, frisch aus dem Ei. Irgendwo da draußen wartet ein Gerät auf dich – aber zuerst musst du wissen, worauf du hören sollst."
+ ],
+ "win": [
+  "Die Verkäuferin drückt einen großen grünen Knopf. Wusch – du fliegst ein Kabel hinunter, durch einen Router und in einen kleinen Lautsprecher auf einem Küchentisch.",
+  "\"Hey Emkay, wie wird das Wetter?\" fragt ein Kind. Und du weißt genau, was du antworten musst. Du bist installiert! Geschafft!"
+ ],
+ "room.nest.name": "das Nest",
+ "room.nest.names": [
+  "nest",
+  "das nest",
+  "strohnest"
+ ],
+ "room.nest.description": "Das Nest der Brüterei: warmes Stroh, sanftes Licht und eine Reihe Eier, jedes ein Skill, der darauf wartet zu schlüpfen.",
+ "room.yard.name": "der Hof",
+ "room.yard.names": [
+  "hof",
+  "den hof",
+  "der hof",
+  "innenhof"
+ ],
+ "room.yard.description": "Der Hof der Brüterei. Frisch geschlüpfte Skills hüpfen zwischen Wegweisern umher, die in alle Richtungen zeigen.",
+ "room.library.name": "die Bibliothek",
+ "room.library.names": [
+  "bibliothek",
+  "die bibliothek",
+  "sprachbibliothek"
+ ],
+ "room.library.description": "Die Sprachbibliothek. Regale voller Wörter in allen Sprachen reichen bis unters Dach.",
+ "room.busstop.name": "die Bushaltestelle",
+ "room.busstop.names": [
+  "bushaltestelle",
+  "die bushaltestelle",
+  "haltestelle"
+ ],
+ "room.busstop.description": "Die Haltestelle des Message-Busses. Ein langer, fröhlicher Bus schnurrt am Bordstein, voller Nachrichten, die überallhin wollen.",
+ "room.marsh.name": "das Fallback-Moor",
+ "room.marsh.names": [
+  "fallback moor",
+  "moor",
+  "das moor",
+  "sumpf",
+  "den sumpf"
+ ],
+ "room.marsh.description": "Das Fallback-Moor, wo alle Fragen landen, die niemand verstanden hat. Sie treiben murmelnd im Nebel umher.",
+ "room.store.name": "der Skill-Laden",
+ "room.store.names": [
+  "skill laden",
+  "laden",
+  "den laden",
+  "der laden",
+  "geschäft"
+ ],
+ "room.store.description": "Der Skill-Laden. Glänzende Skills stehen in den Regalen, jeder in seiner Schachtel, und warten darauf, installiert zu werden.",
+ "room.device.name": "das Gerät",
+ "room.device.names": [
+  "gerät",
+  "das gerät",
+  "lautsprecher",
+  "den lautsprecher"
+ ],
+ "room.device.description": "Das Gerät.",
+ "item.egg.name": "das Ei",
+ "item.egg.names": [
+  "ei",
+  "das ei",
+  "schale",
+  "die schale",
+  "eierschale",
+  "dein ei",
+  "ovos ei"
+ ],
+ "item.egg.description": "Ein schwarzes Ei mit einer roten Schallwelle darüber und vier weißen Buchstaben: O, V, O, S. Dein eigenes Ei! Darin liegt noch etwas.",
+ "item.egg.here": "Deine Eierschale liegt im Nest, in der Mitte gesprungen.",
+ "item.ring.name": "der Lichtring",
+ "item.ring.names": [
+  "lichtring",
+  "den lichtring",
+  "ring",
+  "den ring",
+  "led ring",
+  "licht",
+  "das licht"
+ ],
+ "item.ring.description": "Ein runder Ring aus kleinen Lichtern – so einer, wie ihn ein Lautsprecher trägt, um zu zeigen, dass er zuhört. Er leuchtet sanft blau.",
+ "item.ring.here": "Ein Lichtring liegt leuchtend im Stroh.",
+ "item.intents.name": "die Intents",
+ "item.intents.names": [
+  "intents",
+  "die intents",
+  "intent datei",
+  "die intent datei",
+  "deine intents",
+  "rolle",
+  "die rolle"
+ ],
+ "item.intents.description": "Deine Intent-Datei: eine Rolle mit den Sätzen, auf die du hörst. \"Wie wird das Wetter\", \"Regnet es morgen\" …",
+ "item.intents.here": "Eine kleine Rolle liegt in der Eierschale.",
+ "item.shelves.name": "die Regale",
+ "item.shelves.names": [
+  "regale",
+  "die regale",
+  "regal",
+  "das regal",
+  "bücherregale"
+ ],
+ "item.shelves.description": "Regale voller Bücher, eines für jede Sprache. Im untersten Regal ist eine Lücke.",
+ "item.dialogs.name": "die Dialoge",
+ "item.dialogs.names": [
+  "dialoge",
+  "die dialoge",
+  "dialogbuch",
+  "das dialogbuch",
+  "deine dialoge",
+  "buch",
+  "das buch"
+ ],
+ "item.dialogs.description": "Dein Dialogbuch: alle Antworten, die du geben kannst, in vielen Sprachen. \"Es wird sonnig\", \"Nimm einen Regenschirm mit\" …",
+ "item.dialogs.here": "Ein kleines Buch liegt auf dem Boden.",
+ "item.desk.name": "der Schreibtisch",
+ "item.desk.names": [
+  "schreibtisch",
+  "den schreibtisch",
+  "tisch",
+  "den tisch"
+ ],
+ "item.desk.description": "Ein großer, ordentlicher Schreibtisch mit einem Stempel, einem Stempelkissen und einem Stapel Formulare.",
+ "item.desk.here": "Ein großer Schreibtisch steht unter dem Fenster.",
+ "item.manifest.name": "das Manifest",
+ "item.manifest.names": [
+  "manifest",
+  "das manifest",
+  "skill json",
+  "formular",
+  "das formular"
+ ],
+ "item.manifest.description": "Dein Manifest: ein Formular mit deinem Namen, deiner Version und wer dich gemacht hat. Es ist schon gestempelt.",
+ "item.manifest.here": "Ein Formular liegt auf dem Schreibtisch.",
+ "item.driver.name": "die Busfahrerin",
+ "item.driver.names": [
+  "busfahrerin",
+  "die busfahrerin",
+  "fahrerin",
+  "die fahrerin",
+  "fahrer",
+  "den fahrer"
+ ],
+ "item.driver.description": "Die Fahrerin des Message-Busses. \"Wohin willst du?\" fragt sie. \"Ich nehme nur Skills mit, die wissen, worauf sie hören.\"",
+ "item.driver.here": "Eine Busfahrerin mit blauer Mütze lehnt sich aus dem Fenster.",
+ "item.frog.name": "der Fallback-Frosch",
+ "item.frog.names": [
+  "fallback frosch",
+  "frosch",
+  "den frosch",
+  "dem frosch",
+  "kröte"
+ ],
+ "item.frog.description": "Der Fallback-Frosch. Er fängt alle Fragen, die niemand verstanden hat – aber er hat nichts, womit er antworten kann, also quakt er nur.",
+ "item.frog.here": "Ein großer grüner Frosch sitzt auf einem Stein mitten auf dem Weg.",
+ "item.clerk.name": "die Verkäuferin",
+ "item.clerk.names": [
+  "verkäuferin",
+  "die verkäuferin",
+  "der verkäuferin"
+ ],
+ "item.clerk.description": "Die Verkäuferin, die Brille auf der Nasenspitze. \"Ohne Manifest wird nichts installiert,\" sagt sie.",
+ "item.clerk.here": "Eine freundliche Verkäuferin steht hinter der Theke.",
+ "exit.nest.yard.names": [
+  "raus",
+  "hinaus",
+  "das tor"
+ ],
+ "exit.nest.yard.here": "Ein kleines Tor führt hinaus auf den Hof.",
+ "exit.yard.nest.names": [
+  "zurück",
+  "rein"
+ ],
+ "exit.yard.nest.here": "Das Nest ist gleich hinter dir.",
+ "exit.yard.library.names": [
+  "die hohe tür"
+ ],
+ "exit.yard.library.here": "Eine hohe Tür führt in die Bibliothek.",
+ "exit.yard.busstop.names": [
+  "die straße",
+  "straße"
+ ],
+ "exit.yard.busstop.here": "Eine Straße führt hinunter zur Bushaltestelle.",
+ "exit.library.yard.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.library.yard.here": "Die Tür führt zurück hinaus auf den Hof.",
+ "exit.busstop.yard.names": [
+  "zurück",
+  "die straße"
+ ],
+ "exit.busstop.yard.here": "Die Straße führt zurück hinauf zum Hof.",
+ "exit.busstop.marsh.names": [
+  "bus",
+  "den bus",
+  "in den bus"
+ ],
+ "exit.busstop.marsh.here": "Der Message-Bus fährt zum Fallback-Moor.",
+ "exit.marsh.busstop.names": [
+  "zurück",
+  "den bus"
+ ],
+ "exit.marsh.busstop.here": "Der Bus wartet, um dich zurück zur Haltestelle zu bringen.",
+ "exit.marsh.store.names": [
+  "den pfad",
+  "pfad"
+ ],
+ "exit.marsh.store.here": "Ein Pfad durch den Nebel führt weiter zum Skill-Laden.",
+ "exit.store.marsh.names": [
+  "zurück",
+  "raus",
+  "den pfad"
+ ],
+ "exit.store.marsh.here": "Der Pfad führt zurück ins Moor.",
+ "exit.store.device.names": [
+  "das kabel",
+  "kabel",
+  "den knopf"
+ ],
+ "exit.store.device.here": "Ein Kabel hinten im Laden führt hinaus zu einem echten Gerät.",
+ "say.bus_wait": "\"Nicht so schnell,\" sagt die Fahrerin. \"Ich nehme nur Skills mit, die wissen, worauf sie hören. Zeig mir deine Intents.\"",
+ "say.marsh_dark": "Der Bus hält am Rand des Moors, aber der Nebel ist so dicht, dass du deine eigenen Füße nicht siehst. Ohne Licht gehst du da nicht hinaus.",
+ "say.frog_blocks": "Der Frosch quakt und lässt dich nicht vorbei. \"Quak! Niemand hat mich verstanden! Quak!\"",
+ "say.clerk_wait": "\"Nicht ohne Manifest,\" sagt die Verkäuferin. \"Wie soll das Gerät sonst wissen, wer du bist?\"",
+ "say.egg_look": "Du schaust in die Eierschale. Ganz unten liegt eine kleine zusammengerollte Rolle – deine Intents!",
+ "say.shelves_look": "Du fährst mit dem Finger an den Regalen entlang. Unter S wie Skills ist ein kleines Buch auf den Boden gefallen – deine Dialoge!",
+ "say.desk_look": "Ein Formular mit deinem Namen liegt auf dem Schreibtisch – dein Manifest, schon gestempelt.",
+ "say.driver_ok": "Die Fahrerin liest deine Intents und nickt. \"Wetterfragen! Davon haben wir jede Menge. Steig ein!\"",
+ "say.frog_ok": "Du gibst dem Frosch eine Seite aus deinem Dialogbuch. Er liest sie, und alle verirrten Fragen im Moor verstummen. \"Oh! Das haben sie gemeint!\" Der Frosch hüpft zur Seite.",
+ "say.clerk_ok": "Die Verkäuferin liest dein Manifest, stempelt es noch einmal und legt dich in eine Schachtel mit Schleife. \"Versandfertig,\" sagt sie.",
+ "say.owl_intents": "Die Augen der Eule leuchten auf. \"Huu! Das sind die Wörter, auf die du hörst. Pass gut auf sie auf.\"",
+ "say.owl_yard": "Eine Eule auf dem Torpfosten blinzelt, und ihre Augen leuchten auf. \"Huu? Hat jemand meinen Namen gesagt? Nein? Ich bin die Weckwort-Eule. Ich höre auf meinen Namen – und vergesse alles andere sofort.\"",
+ "say.owl_store": "Die Eule ist vorausgeflogen und sitzt mit leuchtenden Augen auf der Theke. \"Huu! Fast geschafft. Auf einem echten Gerät bin ich es, die dich weckt.\"",
+ "say.owl_1": "\"Huu,\" sagt die Eule. \"Open Source heißt, dass jeder in das Ei hineinschauen kann.\"",
+ "say.owl_2": "\"Huu,\" sagt die Eule. \"Wusstest du, dass deine Wörter in jede Sprache übersetzt werden können?\"",
+ "say.owl_3": "\"Huu?\" Die Augen der Eule leuchten auf. \"Nein, falscher Alarm. Jemand hat 'hey, Mike!' gesagt. Weiterschlafen.\"",
+ "say.owl_4": "\"Huu,\" sagt die Eule. \"Was ich höre, bleibt hier. Versprochen.\"",
+ "say.owl_5": "\"Huu,\" sagt die Eule. \"Jeder Skill fängt als Ei an. Auch die großen.\"",
+ "say.hint_intents": "Ein Skill muss wissen, worauf er hören soll.",
+ "say.hint_egg": "Untersuche deine Eierschale.",
+ "say.hint_ring": "Im Moor ist Nebel. Nimm den Lichtring aus dem Nest.",
+ "say.hint_bus": "Die Busfahrerin nimmt nur Skills mit, die wissen, worauf sie hören.",
+ "say.hint_driver": "An der Haltestelle sag: benutze die Intents an der Fahrerin.",
+ "say.hint_dialogs": "Ein Skill braucht auch Antworten.",
+ "say.hint_shelves": "Untersuche die Regale in der Bibliothek.",
+ "say.hint_frog": "Der Frosch hat nichts, womit er antworten kann.",
+ "say.hint_frog_2": "Im Moor sag: benutze die Dialoge am Frosch.",
+ "say.hint_manifest": "Ohne Manifest wird nichts installiert.",
+ "say.hint_desk": "Untersuche den Schreibtisch in der Bibliothek.",
+ "say.hint_clerk": "Im Laden sag: benutze das Manifest an der Verkäuferin.",
+ "say.hint_go": "Geh zum Gerät!"
+}

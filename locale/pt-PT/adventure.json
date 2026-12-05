@@ -1,0 +1,261 @@
+{
+ "title": "A Chocadeira",
+ "names": [
+  "a chocadeira",
+  "chocadeira",
+  "a aventura do ovo",
+  "a aventura ovos"
+ ],
+ "about": "Acabaste de nascer como uma skill de voz novinha em folha. Encontra as tuas palavras, apanha o autocarro das mensagens e faz com que te instalem num dispositivo a sério.",
+ "intro": [
+  "Crac! Crac … crac! Aparece um buraquinho na casca, depois um grande, e cais a rebolar para um ninho de palha quentinho.",
+  "És uma skill novinha, acabada de sair do ovo. Algures há um dispositivo à tua espera – mas primeiro tens de saber o que escutar."
+ ],
+ "win": [
+  "A empregada carrega num grande botão verde. Fiuu – desces por um cabo, atravessas um router e entras numa colunazinha em cima da mesa de uma cozinha.",
+  "\"Olá Emkay, como vai estar o tempo?\", pergunta uma criança. E tu sabes exatamente o que responder. Ficaste instalada! Conseguiste!"
+ ],
+ "room.nest.name": "o ninho",
+ "room.nest.names": [
+  "ninho",
+  "o ninho",
+  "ninho de palha"
+ ],
+ "room.nest.description": "O ninho da chocadeira: palha quentinha, luz suave e uma fila de ovos, cada um uma skill à espera de nascer.",
+ "room.yard.name": "o pátio",
+ "room.yard.names": [
+  "pátio",
+  "o pátio",
+  "quintal",
+  "o quintal"
+ ],
+ "room.yard.description": "O pátio da chocadeira. Skills acabadas de nascer saltitam entre placas que apontam para todos os lados.",
+ "room.library.name": "a biblioteca",
+ "room.library.names": [
+  "biblioteca",
+  "a biblioteca",
+  "biblioteca de idiomas"
+ ],
+ "room.library.description": "A biblioteca de idiomas. Prateleiras de palavras em todas as línguas chegam até ao teto.",
+ "room.busstop.name": "a paragem",
+ "room.busstop.names": [
+  "paragem",
+  "a paragem",
+  "paragem do autocarro"
+ ],
+ "room.busstop.description": "A paragem do autocarro das mensagens. Um autocarro comprido e alegre ronrona junto ao passeio, cheio de mensagens que vão para todo o lado.",
+ "room.marsh.name": "o pântano Fallback",
+ "room.marsh.names": [
+  "pântano fallback",
+  "pântano",
+  "o pântano",
+  "brejo",
+  "o brejo"
+ ],
+ "room.marsh.description": "O pântano Fallback, onde vão parar todas as perguntas que ninguém entendeu. Elas flutuam na neblina, resmungando.",
+ "room.store.name": "a loja de skills",
+ "room.store.names": [
+  "loja de skills",
+  "loja",
+  "a loja"
+ ],
+ "room.store.description": "A loja de skills. Skills brilhantes esperam nas prateleiras, cada uma na sua caixa, para serem instaladas.",
+ "room.device.name": "o dispositivo",
+ "room.device.names": [
+  "dispositivo",
+  "o dispositivo",
+  "coluna",
+  "a coluna"
+ ],
+ "room.device.description": "O dispositivo.",
+ "item.egg.name": "o ovo",
+ "item.egg.names": [
+  "ovo",
+  "o ovo",
+  "casca",
+  "a casca",
+  "o teu ovo",
+  "o ovo ovos"
+ ],
+ "item.egg.description": "Um ovo preto atravessado por uma onda sonora vermelha, com quatro letras brancas: O, V, O, S. O teu próprio ovo! Ainda há qualquer coisa lá dentro.",
+ "item.egg.here": "A tua casca está no ninho, rachada ao meio.",
+ "item.ring.name": "o anel de luz",
+ "item.ring.names": [
+  "anel de luz",
+  "o anel de luz",
+  "anel",
+  "o anel",
+  "anel led",
+  "luz",
+  "a luz"
+ ],
+ "item.ring.description": "Um anel de luzinhas – como o que uma coluna usa para mostrar que está a ouvir. Brilha num azul suave.",
+ "item.ring.here": "Um anel de luz brilha na palha.",
+ "item.intents.name": "os intents",
+ "item.intents.names": [
+  "intents",
+  "os intents",
+  "ficheiro de intents",
+  "o ficheiro de intents",
+  "os teus intents",
+  "rolo",
+  "o rolo"
+ ],
+ "item.intents.description": "O teu ficheiro de intents: um rolo com as frases que escutas. \"Como vai estar o tempo\", \"Vai chover amanhã\" …",
+ "item.intents.here": "Há um rolinho dentro da casca.",
+ "item.shelves.name": "as prateleiras",
+ "item.shelves.names": [
+  "prateleiras",
+  "as prateleiras",
+  "prateleira",
+  "a prateleira",
+  "estante",
+  "a estante"
+ ],
+ "item.shelves.description": "Prateleiras cheias de livros, um para cada língua. Na prateleira de baixo há um buraco.",
+ "item.dialogs.name": "os diálogos",
+ "item.dialogs.names": [
+  "diálogos",
+  "os diálogos",
+  "livro de diálogos",
+  "o livro de diálogos",
+  "os teus diálogos",
+  "livro",
+  "o livro"
+ ],
+ "item.dialogs.description": "O teu livro de diálogos: todas as respostas que podes dar, em muitas línguas. \"Vai estar sol\", \"Leva o guarda-chuva\" …",
+ "item.dialogs.here": "Há um livrinho no chão.",
+ "item.desk.name": "a secretária",
+ "item.desk.names": [
+  "secretária",
+  "a secretária",
+  "mesa",
+  "a mesa"
+ ],
+ "item.desk.description": "Uma secretária grande e arrumada, com um carimbo, uma almofada de tinta e uma pilha de formulários.",
+ "item.desk.here": "Debaixo da janela há uma grande secretária.",
+ "item.manifest.name": "o manifesto",
+ "item.manifest.names": [
+  "manifesto",
+  "o manifesto",
+  "skill json",
+  "formulário",
+  "o formulário"
+ ],
+ "item.manifest.description": "O teu manifesto: um formulário com o teu nome, a tua versão e quem te fez. Já está carimbado.",
+ "item.manifest.here": "Há um formulário em cima da secretária.",
+ "item.driver.name": "a motorista",
+ "item.driver.names": [
+  "motorista",
+  "a motorista",
+  "o motorista"
+ ],
+ "item.driver.description": "A motorista do autocarro das mensagens. \"Para onde vais?\", pergunta. \"Só levo skills que sabem o que escutar.\"",
+ "item.driver.here": "Uma motorista de boné azul debruça-se à janela.",
+ "item.frog.name": "a rã Fallback",
+ "item.frog.names": [
+  "rã fallback",
+  "rã",
+  "a rã",
+  "sapo",
+  "o sapo"
+ ],
+ "item.frog.description": "A rã Fallback. Apanha todas as perguntas que ninguém entendeu – mas não tem nada para responder, por isso só coaxa.",
+ "item.frog.here": "Uma grande rã verde está sentada numa pedra a meio do caminho.",
+ "item.clerk.name": "a empregada",
+ "item.clerk.names": [
+  "empregada",
+  "a empregada",
+  "vendedora",
+  "a vendedora"
+ ],
+ "item.clerk.description": "A empregada da loja, com os óculos na ponta do nariz. \"Sem manifesto nada se instala\", diz ela.",
+ "item.clerk.here": "Uma empregada simpática está atrás do balcão.",
+ "exit.nest.yard.names": [
+  "fora",
+  "o portão"
+ ],
+ "exit.nest.yard.here": "Um portãozinho dá para o pátio.",
+ "exit.yard.nest.names": [
+  "voltar",
+  "dentro"
+ ],
+ "exit.yard.nest.here": "O ninho está mesmo atrás de ti.",
+ "exit.yard.library.names": [
+  "a porta alta"
+ ],
+ "exit.yard.library.here": "Uma porta alta leva à biblioteca.",
+ "exit.yard.busstop.names": [
+  "a estrada",
+  "estrada"
+ ],
+ "exit.yard.busstop.here": "Uma estrada desce até à paragem.",
+ "exit.library.yard.names": [
+  "voltar",
+  "fora",
+  "a porta"
+ ],
+ "exit.library.yard.here": "A porta leva de volta ao pátio.",
+ "exit.busstop.yard.names": [
+  "voltar",
+  "a estrada"
+ ],
+ "exit.busstop.yard.here": "A estrada sobe de volta ao pátio.",
+ "exit.busstop.marsh.names": [
+  "autocarro",
+  "o autocarro"
+ ],
+ "exit.busstop.marsh.here": "O autocarro das mensagens vai para o pântano Fallback.",
+ "exit.marsh.busstop.names": [
+  "voltar",
+  "o autocarro"
+ ],
+ "exit.marsh.busstop.here": "O autocarro espera para te levar de volta à paragem.",
+ "exit.marsh.store.names": [
+  "o trilho",
+  "trilho"
+ ],
+ "exit.marsh.store.here": "Um trilho no nevoeiro leva à loja de skills.",
+ "exit.store.marsh.names": [
+  "voltar",
+  "fora"
+ ],
+ "exit.store.marsh.here": "O trilho leva de volta ao pântano.",
+ "exit.store.device.names": [
+  "o cabo",
+  "cabo",
+  "o botão"
+ ],
+ "exit.store.device.here": "Um cabo ao fundo da loja leva a um dispositivo a sério.",
+ "say.bus_wait": "\"Não tão depressa\", diz a motorista. \"Só levo skills que sabem o que escutar. Mostra-me os teus intents.\"",
+ "say.marsh_dark": "O autocarro para à beira do pântano, mas o nevoeiro é tão cerrado que não vês os teus próprios pés. Sem luz não sais lá para fora.",
+ "say.frog_blocks": "A rã coaxa e não te deixa passar. \"Croac! Ninguém me entendeu! Croac!\"",
+ "say.clerk_wait": "\"Sem manifesto, não\", diz a empregada. \"Senão, como é que o dispositivo vai saber quem és?\"",
+ "say.egg_look": "Olhas para dentro da casca. Enrolado no fundo há um rolinho – os teus intents!",
+ "say.shelves_look": "Passas o dedo pelas prateleiras. Debaixo do S de Skills, um livrinho caiu ao chão – os teus diálogos!",
+ "say.desk_look": "Em cima da secretária há um formulário com o teu nome – o teu manifesto, já carimbado.",
+ "say.driver_ok": "A motorista lê os teus intents e acena com a cabeça. \"Perguntas sobre o tempo! Disso temos muitas. Sobe!\"",
+ "say.frog_ok": "Dás à rã uma página do teu livro de diálogos. Ela lê-a, e todas as perguntas perdidas do pântano se calam. \"Ah! Era isso que queriam dizer!\" A rã salta para o lado.",
+ "say.clerk_ok": "A empregada lê o teu manifesto, carimba-o outra vez e põe-te numa caixa com um laço. \"Pronta para enviar\", diz.",
+ "say.owl_intents": "Os olhos da coruja acendem-se. \"Uh! Essas são as palavras que escutas. Guarda-as bem.\"",
+ "say.owl_yard": "Uma coruja no poste do portão pisca os olhos, que se acendem. \"Uh? Alguém disse o meu nome? Não? Sou a coruja da palavra de ativação. Escuto o meu nome – e esqueço tudo o resto logo a seguir.\"",
+ "say.owl_store": "A coruja voou à frente e está no balcão com os olhos acesos. \"Uh! Quase lá. Num dispositivo a sério sou eu que te vou acordar.\"",
+ "say.owl_1": "\"Uh\", diz a coruja. \"Código aberto quer dizer que qualquer pessoa pode espreitar para dentro do ovo.\"",
+ "say.owl_2": "\"Uh\", diz a coruja. \"Sabias que as tuas palavras podem ser traduzidas para qualquer língua?\"",
+ "say.owl_3": "\"Uh?\" Os olhos da coruja acendem-se. \"Não, falso alarme. Alguém disse 'olá, Mike!'. Volto a dormir.\"",
+ "say.owl_4": "\"Uh\", diz a coruja. \"O que eu ouço fica aqui. Prometo.\"",
+ "say.owl_5": "\"Uh\", diz a coruja. \"Todas as skills começam como um ovo. Até as grandes.\"",
+ "say.hint_intents": "Uma skill tem de saber o que escutar.",
+ "say.hint_egg": "Olha para a tua casca.",
+ "say.hint_ring": "Há nevoeiro no pântano. Apanha o anel de luz do ninho.",
+ "say.hint_bus": "A motorista só leva skills que sabem o que escutar.",
+ "say.hint_driver": "Na paragem, diz: usa os intents na motorista.",
+ "say.hint_dialogs": "Uma skill também precisa de respostas.",
+ "say.hint_shelves": "Olha para as prateleiras da biblioteca.",
+ "say.hint_frog": "A rã não tem nada para responder.",
+ "say.hint_frog_2": "No pântano, diz: usa os diálogos na rã.",
+ "say.hint_manifest": "Sem manifesto nada se instala.",
+ "say.hint_desk": "Olha para a secretária da biblioteca.",
+ "say.hint_clerk": "Na loja, diz: usa o manifesto na empregada.",
+ "say.hint_go": "Vai para o dispositivo!"
+}

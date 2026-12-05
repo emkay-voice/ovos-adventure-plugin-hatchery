@@ -1,0 +1,264 @@
+{
+ "title": "La Couveuse",
+ "names": [
+  "la couveuse",
+  "couveuse",
+  "l'aventure de l'œuf",
+  "l'aventure ovos"
+ ],
+ "about": "Tu viens d'éclore : tu es une toute nouvelle skill vocale. Trouve tes mots, attrape le bus des messages et fais-toi installer sur un vrai appareil.",
+ "intro": [
+  "Crac ! Crac … crac ! Un petit trou apparaît dans la coquille, puis un grand, et tu dégringoles dans un nid de paille bien chaud.",
+  "Tu es une skill toute neuve, tout juste sortie de l'œuf. Quelque part, un appareil t'attend – mais d'abord, tu dois savoir ce que tu dois écouter."
+ ],
+ "win": [
+  "La vendeuse appuie sur un gros bouton vert. Fiou – tu glisses le long d'un câble, à travers un routeur, jusque dans un petit haut-parleur sur une table de cuisine.",
+  "« Hé Emkay, quel temps fera-t-il ? » demande un enfant. Et tu sais exactement quoi répondre. Te voilà installée ! Tu as réussi !"
+ ],
+ "room.nest.name": "le nid",
+ "room.nest.names": [
+  "nid",
+  "le nid",
+  "nid de paille"
+ ],
+ "room.nest.description": "Le nid de la couveuse : de la paille chaude, une lumière douce et une rangée d'œufs, chacun une skill qui attend d'éclore.",
+ "room.yard.name": "la cour",
+ "room.yard.names": [
+  "cour",
+  "la cour",
+  "la basse-cour"
+ ],
+ "room.yard.description": "La cour de la couveuse. Des skills fraîchement écloses sautillent entre des panneaux qui pointent dans tous les sens.",
+ "room.library.name": "la bibliothèque",
+ "room.library.names": [
+  "bibliothèque",
+  "la bibliothèque",
+  "la bibliothèque des langues"
+ ],
+ "room.library.description": "La bibliothèque des langues. Des étagères de mots dans toutes les langues montent jusqu'au toit.",
+ "room.busstop.name": "l'arrêt de bus",
+ "room.busstop.names": [
+  "arrêt de bus",
+  "l'arrêt de bus",
+  "l'arrêt",
+  "arrêt"
+ ],
+ "room.busstop.description": "L'arrêt du bus des messages. Un long bus joyeux ronronne au bord du trottoir, plein de messages qui vont partout.",
+ "room.marsh.name": "le marais Fallback",
+ "room.marsh.names": [
+  "marais fallback",
+  "marais",
+  "le marais"
+ ],
+ "room.marsh.description": "Le marais Fallback, où finissent toutes les questions que personne n'a comprises. Elles flottent dans le brouillard en marmonnant.",
+ "room.store.name": "la boutique de skills",
+ "room.store.names": [
+  "boutique de skills",
+  "boutique",
+  "la boutique",
+  "magasin",
+  "le magasin"
+ ],
+ "room.store.description": "La boutique de skills. Des skills brillantes attendent sur les étagères, chacune dans sa boîte, d'être installées.",
+ "room.device.name": "l'appareil",
+ "room.device.names": [
+  "appareil",
+  "l'appareil",
+  "haut-parleur",
+  "le haut-parleur"
+ ],
+ "room.device.description": "L'appareil.",
+ "item.egg.name": "l'œuf",
+ "item.egg.names": [
+  "œuf",
+  "l'œuf",
+  "oeuf",
+  "l'oeuf",
+  "coquille",
+  "la coquille",
+  "ton œuf",
+  "l'œuf ovos"
+ ],
+ "item.egg.description": "Un œuf noir traversé d'une onde sonore rouge, avec quatre lettres blanches : O, V, O, S. Ton propre œuf ! Il y a encore quelque chose dedans.",
+ "item.egg.here": "Ta coquille est posée dans le nid, fendue en deux.",
+ "item.ring.name": "l'anneau lumineux",
+ "item.ring.names": [
+  "anneau lumineux",
+  "l'anneau lumineux",
+  "anneau",
+  "l'anneau",
+  "anneau led",
+  "lumière",
+  "la lumière"
+ ],
+ "item.ring.description": "Un anneau de petites lumières – comme celui que porte un haut-parleur pour montrer qu'il écoute. Il brille d'un bleu doux.",
+ "item.ring.here": "Un anneau lumineux brille dans la paille.",
+ "item.intents.name": "les intents",
+ "item.intents.names": [
+  "intents",
+  "les intents",
+  "fichier intent",
+  "le fichier intent",
+  "tes intents",
+  "rouleau",
+  "le rouleau"
+ ],
+ "item.intents.description": "Ton fichier d'intents : un rouleau avec les phrases que tu écoutes. « Quel temps fera-t-il », « Va-t-il pleuvoir demain » …",
+ "item.intents.here": "Un petit rouleau est posé dans la coquille.",
+ "item.shelves.name": "les étagères",
+ "item.shelves.names": [
+  "étagères",
+  "les étagères",
+  "étagère",
+  "l'étagère"
+ ],
+ "item.shelves.description": "Des étagères pleines de livres, un pour chaque langue. Sur l'étagère du bas, il y a un trou.",
+ "item.dialogs.name": "les dialogues",
+ "item.dialogs.names": [
+  "dialogues",
+  "les dialogues",
+  "livre de dialogues",
+  "le livre de dialogues",
+  "tes dialogues",
+  "livre",
+  "le livre"
+ ],
+ "item.dialogs.description": "Ton livre de dialogues : toutes les réponses que tu peux donner, en plein de langues. « Il fera beau », « Prends un parapluie » …",
+ "item.dialogs.here": "Un petit livre est tombé par terre.",
+ "item.desk.name": "le bureau",
+ "item.desk.names": [
+  "bureau",
+  "le bureau",
+  "table",
+  "la table"
+ ],
+ "item.desk.description": "Un grand bureau bien rangé, avec un tampon, un encreur et une pile de formulaires.",
+ "item.desk.here": "Un grand bureau se trouve sous la fenêtre.",
+ "item.manifest.name": "le manifeste",
+ "item.manifest.names": [
+  "manifeste",
+  "le manifeste",
+  "skill json",
+  "formulaire",
+  "le formulaire"
+ ],
+ "item.manifest.description": "Ton manifeste : un formulaire avec ton nom, ta version et qui t'a créée. Il est déjà tamponné.",
+ "item.manifest.here": "Un formulaire est posé sur le bureau.",
+ "item.driver.name": "la conductrice",
+ "item.driver.names": [
+  "conductrice",
+  "la conductrice",
+  "chauffeur",
+  "le chauffeur"
+ ],
+ "item.driver.description": "La conductrice du bus des messages. « Tu vas où ? » demande-t-elle. « Je ne prends que les skills qui savent ce qu'elles écoutent. »",
+ "item.driver.here": "Une conductrice en casquette bleue se penche par la fenêtre.",
+ "item.frog.name": "la grenouille Fallback",
+ "item.frog.names": [
+  "grenouille fallback",
+  "grenouille",
+  "la grenouille",
+  "crapaud",
+  "le crapaud"
+ ],
+ "item.frog.description": "La grenouille Fallback. Elle attrape toutes les questions que personne n'a comprises – mais elle n'a rien pour y répondre, alors elle coasse.",
+ "item.frog.here": "Une grosse grenouille verte est assise sur une pierre au milieu du chemin.",
+ "item.clerk.name": "la vendeuse",
+ "item.clerk.names": [
+  "vendeuse",
+  "la vendeuse",
+  "marchande",
+  "la marchande"
+ ],
+ "item.clerk.description": "La vendeuse, les lunettes au bout du nez. « Rien ne s'installe sans manifeste », dit-elle.",
+ "item.clerk.here": "Une vendeuse aimable se tient derrière le comptoir.",
+ "exit.nest.yard.names": [
+  "dehors",
+  "le portail"
+ ],
+ "exit.nest.yard.here": "Un petit portail mène dehors, dans la cour.",
+ "exit.yard.nest.names": [
+  "retour",
+  "dedans"
+ ],
+ "exit.yard.nest.here": "Le nid est juste derrière toi.",
+ "exit.yard.library.names": [
+  "la grande porte"
+ ],
+ "exit.yard.library.here": "Une grande porte mène à la bibliothèque.",
+ "exit.yard.busstop.names": [
+  "la route",
+  "route"
+ ],
+ "exit.yard.busstop.here": "Une route descend jusqu'à l'arrêt de bus.",
+ "exit.library.yard.names": [
+  "retour",
+  "dehors",
+  "la porte"
+ ],
+ "exit.library.yard.here": "La porte ramène dehors, dans la cour.",
+ "exit.busstop.yard.names": [
+  "retour",
+  "la route"
+ ],
+ "exit.busstop.yard.here": "La route remonte jusqu'à la cour.",
+ "exit.busstop.marsh.names": [
+  "bus",
+  "le bus",
+  "dans le bus"
+ ],
+ "exit.busstop.marsh.here": "Le bus des messages va au marais Fallback.",
+ "exit.marsh.busstop.names": [
+  "retour",
+  "le bus"
+ ],
+ "exit.marsh.busstop.here": "Le bus attend pour te ramener à l'arrêt.",
+ "exit.marsh.store.names": [
+  "le sentier",
+  "sentier"
+ ],
+ "exit.marsh.store.here": "Un sentier à travers le brouillard mène à la boutique de skills.",
+ "exit.store.marsh.names": [
+  "retour",
+  "dehors",
+  "le sentier"
+ ],
+ "exit.store.marsh.here": "Le sentier ramène dans le marais.",
+ "exit.store.device.names": [
+  "le câble",
+  "câble",
+  "le bouton"
+ ],
+ "exit.store.device.here": "Un câble au fond de la boutique mène à un vrai appareil.",
+ "say.bus_wait": "« Pas si vite », dit la conductrice. « Je ne prends que les skills qui savent ce qu'elles écoutent. Montre-moi tes intents. »",
+ "say.marsh_dark": "Le bus s'arrête au bord du marais, mais le brouillard est si épais que tu ne vois pas tes pieds. Tu n'iras pas là-bas sans lumière.",
+ "say.frog_blocks": "La grenouille coasse et ne te laisse pas passer. « Croâ ! Personne ne m'a comprise ! Croâ ! »",
+ "say.clerk_wait": "« Pas sans manifeste », dit la vendeuse. « Sinon, comment l'appareil saurait-il qui tu es ? »",
+ "say.egg_look": "Tu regardes dans la coquille. Tout au fond, il y a un petit rouleau – tes intents !",
+ "say.shelves_look": "Tu passes le doigt le long des étagères. Sous le S de Skills, un petit livre est tombé par terre – tes dialogues !",
+ "say.desk_look": "Un formulaire à ton nom est posé sur le bureau – ton manifeste, déjà tamponné.",
+ "say.driver_ok": "La conductrice lit tes intents et hoche la tête. « Des questions sur la météo ! On en a plein. Monte ! »",
+ "say.frog_ok": "Tu donnes à la grenouille une page de ton livre de dialogues. Elle la lit, et toutes les questions perdues du marais se taisent. « Oh ! C'est ça qu'elles voulaient dire ! » La grenouille saute de côté.",
+ "say.clerk_ok": "La vendeuse lit ton manifeste, le tamponne encore une fois et te met dans une boîte avec un nœud. « Prête à partir », dit-elle.",
+ "say.owl_intents": "Les yeux de la chouette s'allument. « Hou ! Ce sont les mots que tu écoutes. Garde-les bien. »",
+ "say.owl_yard": "Une chouette sur le poteau du portail cligne des yeux, qui s'allument. « Hou ? Quelqu'un a dit mon nom ? Non ? Je suis la chouette du mot d'éveil. J'écoute mon nom – et j'oublie tout le reste aussitôt. »",
+ "say.owl_store": "La chouette a pris de l'avance et se tient sur le comptoir, les yeux brillants. « Hou ! Presque arrivée. Sur un vrai appareil, c'est moi qui te réveillerai. »",
+ "say.owl_1": "« Hou », dit la chouette. « Open source, ça veut dire que tout le monde peut regarder dans l'œuf. »",
+ "say.owl_2": "« Hou », dit la chouette. « Tu savais que tes mots peuvent être traduits dans toutes les langues ? »",
+ "say.owl_3": "« Hou ? » Les yeux de la chouette s'allument. « Non, fausse alerte. Quelqu'un a dit \"hé, Mike !\" Je me rendors. »",
+ "say.owl_4": "« Hou », dit la chouette. « Ce que j'entends reste ici. C'est promis. »",
+ "say.owl_5": "« Hou », dit la chouette. « Toutes les skills commencent par un œuf. Même les grandes. »",
+ "say.hint_intents": "Une skill doit savoir ce qu'elle écoute.",
+ "say.hint_egg": "Regarde ta coquille.",
+ "say.hint_ring": "Il y a du brouillard dans le marais. Prends l'anneau lumineux dans le nid.",
+ "say.hint_bus": "La conductrice ne prend que les skills qui savent ce qu'elles écoutent.",
+ "say.hint_driver": "À l'arrêt, dis : utilise les intents sur la conductrice.",
+ "say.hint_dialogs": "Une skill a aussi besoin de réponses.",
+ "say.hint_shelves": "Regarde les étagères de la bibliothèque.",
+ "say.hint_frog": "La grenouille n'a rien pour répondre.",
+ "say.hint_frog_2": "Dans le marais, dis : utilise les dialogues sur la grenouille.",
+ "say.hint_manifest": "Rien ne s'installe sans manifeste.",
+ "say.hint_desk": "Regarde le bureau de la bibliothèque.",
+ "say.hint_clerk": "Dans la boutique, dis : utilise le manifeste sur la vendeuse.",
+ "say.hint_go": "Va à l'appareil !"
+}

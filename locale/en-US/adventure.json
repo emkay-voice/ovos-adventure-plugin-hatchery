@@ -1,0 +1,266 @@
+{
+ "title": "The Hatchery",
+ "names": [
+  "the hatchery",
+  "hatchery",
+  "the egg adventure",
+  "the ovos adventure"
+ ],
+ "about": "You have just hatched as a brand new voice skill. Find your words, catch the Message Bus and get installed on a real device.",
+ "intro": [
+  "Crack! Crack … crack! A little hole appears in the shell, then a big one, and you tumble out into a warm nest of straw.",
+  "You are a brand new skill, fresh from the egg. Somewhere out there is a device waiting for you – but first you need to know what to listen for."
+ ],
+ "win": [
+  "The clerk presses a big green button. Whoosh – you fly down a cable, through a router and into a little speaker on a kitchen table.",
+  "\"Hey Emkay, what's the weather like?\" asks a child. And you know exactly what to answer. You are installed! You did it!"
+ ],
+ "room.nest.name": "the nest",
+ "room.nest.names": [
+  "nest",
+  "the straw nest"
+ ],
+ "room.nest.description": "The hatchery nest: warm straw, soft light and a row of eggs, each one a skill waiting to hatch.",
+ "room.yard.name": "the yard",
+ "room.yard.names": [
+  "yard",
+  "the hatchery yard",
+  "the courtyard"
+ ],
+ "room.yard.description": "The hatchery yard. Freshly hatched skills hop about between signposts pointing every which way.",
+ "room.library.name": "the library",
+ "room.library.names": [
+  "library",
+  "the locale library"
+ ],
+ "room.library.description": "The locale library. Shelves of words in every language reach all the way up to the roof.",
+ "room.busstop.name": "the bus stop",
+ "room.busstop.names": [
+  "bus stop",
+  "the stop"
+ ],
+ "room.busstop.description": "The bus stop of the Message Bus. A long, cheerful bus purrs at the kerb, full of messages going everywhere.",
+ "room.marsh.name": "the Fallback marsh",
+ "room.marsh.names": [
+  "fallback marsh",
+  "marsh",
+  "the marsh",
+  "the swamp",
+  "swamp"
+ ],
+ "room.marsh.description": "The Fallback marsh, where every question nobody understood ends up. They drift about in the fog, mumbling.",
+ "room.store.name": "the skill store",
+ "room.store.names": [
+  "skill store",
+  "store",
+  "the store",
+  "the shop",
+  "shop"
+ ],
+ "room.store.description": "The skill store. Shiny skills sit on shelves, each in its own box, waiting to be installed.",
+ "room.device.name": "the device",
+ "room.device.names": [
+  "device",
+  "the speaker",
+  "speaker"
+ ],
+ "room.device.description": "The device.",
+ "item.egg.name": "the egg",
+ "item.egg.names": [
+  "egg",
+  "the shell",
+  "shell",
+  "the eggshell",
+  "your egg",
+  "the ovos egg"
+ ],
+ "item.egg.description": "A black egg with a red sound wave across it and four white letters: O, V, O, S. Your own egg! Something is still lying inside it.",
+ "item.egg.here": "Your eggshell lies in the nest, cracked down the middle.",
+ "item.ring.name": "the light ring",
+ "item.ring.names": [
+  "light ring",
+  "ring",
+  "the ring",
+  "the led ring",
+  "led ring",
+  "light",
+  "the light"
+ ],
+ "item.ring.description": "A round ring of little lights – the kind a speaker wears to show it is listening. It glows softly blue.",
+ "item.ring.here": "A light ring lies glowing in the straw.",
+ "item.intents.name": "the intents",
+ "item.intents.names": [
+  "intents",
+  "the intent file",
+  "intent file",
+  "your intents",
+  "the intent"
+ ],
+ "item.intents.description": "Your intent file: a scroll with the sentences you listen for. \"What's the weather like\", \"Will it rain tomorrow\" …",
+ "item.intents.here": "A small scroll lies in the eggshell.",
+ "item.shelves.name": "the shelves",
+ "item.shelves.names": [
+  "shelves",
+  "the shelf",
+  "shelf",
+  "the bookshelves"
+ ],
+ "item.shelves.description": "Shelves full of books, one for every language. On the bottom shelf there is a gap.",
+ "item.dialogs.name": "the dialogs",
+ "item.dialogs.names": [
+  "dialogs",
+  "the dialog book",
+  "dialog book",
+  "your dialogs",
+  "the book",
+  "book"
+ ],
+ "item.dialogs.description": "Your dialog book: all the answers you can give, in many languages. \"It's sunny\", \"Bring an umbrella\" …",
+ "item.dialogs.here": "A little book lies on the floor.",
+ "item.desk.name": "the desk",
+ "item.desk.names": [
+  "desk",
+  "the librarian's desk",
+  "the table"
+ ],
+ "item.desk.description": "A big, tidy desk with a stamp, an inkpad and a pile of forms.",
+ "item.desk.here": "A big desk stands under the window.",
+ "item.manifest.name": "the manifest",
+ "item.manifest.names": [
+  "manifest",
+  "the skill json",
+  "skill json",
+  "the form",
+  "form"
+ ],
+ "item.manifest.description": "Your manifest: a form with your name, your version and who made you. It's already stamped.",
+ "item.manifest.here": "A form lies on the desk.",
+ "item.driver.name": "the bus driver",
+ "item.driver.names": [
+  "bus driver",
+  "driver",
+  "the driver"
+ ],
+ "item.driver.description": "The bus driver of the Message Bus. \"Where are you going?\" she asks. \"I only take skills that know what they listen for.\"",
+ "item.driver.here": "A bus driver in a blue cap leans out of the window.",
+ "item.frog.name": "the Fallback frog",
+ "item.frog.names": [
+  "fallback frog",
+  "frog",
+  "the frog",
+  "the toad"
+ ],
+ "item.frog.description": "The Fallback frog. It catches every question nobody understood – but it has nothing to answer with, so it just croaks.",
+ "item.frog.here": "A big green frog sits on a stone in the middle of the path.",
+ "item.clerk.name": "the clerk",
+ "item.clerk.names": [
+  "clerk",
+  "the shop clerk",
+  "the shopkeeper",
+  "shopkeeper"
+ ],
+ "item.clerk.description": "The store clerk, with glasses on the tip of her nose. \"Nothing gets installed without a manifest,\" she says.",
+ "item.clerk.here": "A friendly clerk stands behind the counter.",
+ "exit.nest.yard.names": [
+  "out",
+  "the yard",
+  "yard"
+ ],
+ "exit.nest.yard.here": "A little gate leads out into the yard.",
+ "exit.yard.nest.names": [
+  "back",
+  "the nest",
+  "nest"
+ ],
+ "exit.yard.nest.here": "The nest is just behind you.",
+ "exit.yard.library.names": [
+  "the library",
+  "library"
+ ],
+ "exit.yard.library.here": "A tall door leads to the library.",
+ "exit.yard.busstop.names": [
+  "the bus stop",
+  "bus stop",
+  "the road",
+  "road"
+ ],
+ "exit.yard.busstop.here": "A road leads down to the bus stop.",
+ "exit.library.yard.names": [
+  "back",
+  "out",
+  "the door"
+ ],
+ "exit.library.yard.here": "The door leads back out to the yard.",
+ "exit.busstop.yard.names": [
+  "back",
+  "the road",
+  "the yard"
+ ],
+ "exit.busstop.yard.here": "The road leads back up to the yard.",
+ "exit.busstop.marsh.names": [
+  "the bus",
+  "bus",
+  "the marsh",
+  "marsh",
+  "on the bus"
+ ],
+ "exit.busstop.marsh.here": "The Message Bus is going to the Fallback marsh.",
+ "exit.marsh.busstop.names": [
+  "back",
+  "the bus",
+  "bus"
+ ],
+ "exit.marsh.busstop.here": "The bus waits to take you back to the bus stop.",
+ "exit.marsh.store.names": [
+  "the path",
+  "path",
+  "the store",
+  "store"
+ ],
+ "exit.marsh.store.here": "A path through the fog leads on to the skill store.",
+ "exit.store.marsh.names": [
+  "back",
+  "out",
+  "the path"
+ ],
+ "exit.store.marsh.here": "The path leads back into the marsh.",
+ "exit.store.device.names": [
+  "the cable",
+  "cable",
+  "the device",
+  "device",
+  "the button"
+ ],
+ "exit.store.device.here": "A cable at the back of the store leads out to a real device.",
+ "say.bus_wait": "\"Not so fast,\" says the driver. \"I only take skills that know what they listen for. Show me your intents.\"",
+ "say.marsh_dark": "The bus stops at the edge of the marsh, but the fog is so thick you can't see your own feet. You won't go out there without a light.",
+ "say.frog_blocks": "The frog croaks and won't let you pass. \"Croak! Nobody understood me! Croak!\"",
+ "say.clerk_wait": "\"Not without a manifest,\" says the clerk. \"How else will the device know who you are?\"",
+ "say.egg_look": "You look into the eggshell. Rolled up at the bottom lies a little scroll – your intents!",
+ "say.shelves_look": "You run your finger along the shelves. Under the S for Skills, a little book has fallen to the floor – your dialogs!",
+ "say.desk_look": "A form with your name on it lies on the desk – your manifest, already stamped.",
+ "say.driver_ok": "The driver reads your intents and nods. \"Weather questions! We have plenty of those. Hop on!\"",
+ "say.frog_ok": "You hand the frog a page from your dialog book. It reads it, and all the lost questions in the marsh fall quiet. \"Oh! That's what they meant!\" The frog hops aside.",
+ "say.clerk_ok": "The clerk reads your manifest, stamps it once more and puts you in a box with a bow on top. \"Ready to go,\" she says.",
+ "say.owl_intents": "The owl's eyes light up. \"Hoo! Those are the words you listen for. Keep them close.\"",
+ "say.owl_yard": "An owl on the gatepost blinks, and its eyes light up. \"Hoo? Did someone say my name? No? I'm the wake-word owl. I listen for my name – and forget everything else straight away.\"",
+ "say.owl_store": "The owl has flown ahead and sits on the counter, its eyes glowing. \"Hoo! Nearly there. On a real device I will be the one who wakes you.\"",
+ "say.owl_1": "\"Hoo,\" says the owl. \"Open source means anyone can look inside the egg.\"",
+ "say.owl_2": "\"Hoo,\" says the owl. \"Did you know your words can be translated into any language?\"",
+ "say.owl_3": "\"Hoo?\" The owl's eyes light up. \"No, false alarm. Somebody said 'hey, Mike!' Back to sleep.\"",
+ "say.owl_4": "\"Hoo,\" says the owl. \"What I hear stays here. That's a promise.\"",
+ "say.owl_5": "\"Hoo,\" says the owl. \"Every skill starts as an egg. Even the big ones.\"",
+ "say.hint_intents": "A skill needs to know what to listen for.",
+ "say.hint_egg": "Look at your eggshell.",
+ "say.hint_ring": "The marsh is foggy. Take the light ring from the nest.",
+ "say.hint_bus": "The bus driver only takes skills that know what they listen for.",
+ "say.hint_driver": "At the bus stop, say: use the intents on the driver.",
+ "say.hint_dialogs": "A skill needs answers too.",
+ "say.hint_shelves": "Look at the shelves in the library.",
+ "say.hint_frog": "The frog has nothing to answer with.",
+ "say.hint_frog_2": "In the marsh, say: use the dialogs on the frog.",
+ "say.hint_manifest": "Nothing gets installed without a manifest.",
+ "say.hint_desk": "Look at the desk in the library.",
+ "say.hint_clerk": "In the store, say: use the manifest on the clerk.",
+ "say.hint_go": "Go to the device!"
+}

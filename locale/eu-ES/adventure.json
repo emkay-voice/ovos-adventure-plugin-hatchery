@@ -1,0 +1,242 @@
+{
+ "title": "Txitoldegia",
+ "names": [
+  "txitoldegia",
+  "arrautzaren abentura",
+  "ovos abentura"
+ ],
+ "about": "Ahots-skill berri-berri gisa jaio berri zara. Aurkitu zure hitzak, hartu mezuen autobusa eta lortu benetako gailu batean instalatzea.",
+ "intro": [
+  "Krak! Krak … krak! Zulotxo bat agertzen da oskolean, gero handi bat, eta lastozko habia epel batera erortzen zara biraka.",
+  "Skill berri-berria zara, arrautzatik irten berria. Nonbait gailu bat zure zain dago – baina lehenik zer entzun behar duzun jakin behar duzu."
+ ],
+ "win": [
+  "Saltzaileak botoi berde handi bat sakatzen du. Fiuu – kable batean behera zoaz, router bat zeharkatzen duzu eta sukaldeko mahai bateko bozgorailu txiki batean sartzen zara.",
+  "\"Aizu Emkay, zer eguraldi egingo du?\" galdetzen du haur batek. Eta zuk badakizu zer erantzun. Instalatuta zaude! Lortu duzu!"
+ ],
+ "room.nest.name": "habia",
+ "room.nest.names": [
+  "habia",
+  "habiara",
+  "lastozko habia"
+ ],
+ "room.nest.description": "Txitoldegiko habia: lasto epela, argi leuna eta arrautza ilara bat, bakoitza jaiotzeko zain dagoen skill bat.",
+ "room.yard.name": "patioa",
+ "room.yard.names": [
+  "patioa",
+  "patiora",
+  "baserriko patioa"
+ ],
+ "room.yard.description": "Txitoldegiko patioa. Jaio berri diren skillak jauzika dabiltza norabide guztietara seinalatzen duten seinaleen artean.",
+ "room.library.name": "liburutegia",
+ "room.library.names": [
+  "liburutegia",
+  "liburutegira",
+  "hizkuntzen liburutegia"
+ ],
+ "room.library.description": "Hizkuntzen liburutegia. Hizkuntza guztietako hitzez betetako apalak sabaira arte iristen dira.",
+ "room.busstop.name": "geltokia",
+ "room.busstop.names": [
+  "geltokia",
+  "geltokira",
+  "autobus geltokia",
+  "autobus geltokira"
+ ],
+ "room.busstop.description": "Mezuen autobusaren geltokia. Autobus luze eta alai bat zurrungaka dago espaloi ondoan, leku guztietara doazen mezuz beteta.",
+ "room.marsh.name": "Fallback zingira",
+ "room.marsh.names": [
+  "fallback zingira",
+  "zingira",
+  "zingirara",
+  "padura",
+  "padurara"
+ ],
+ "room.marsh.description": "Fallback zingira, inork ulertu ez zituen galdera guztiak amaitzen diren lekua. Lainoan dabiltza, marmarka.",
+ "room.store.name": "skill denda",
+ "room.store.names": [
+  "skill denda",
+  "denda",
+  "dendara",
+  "skill dendara"
+ ],
+ "room.store.description": "Skill denda. Skill distiratsuak apaletan daude, bakoitza bere kutxan, instalatuak izateko zain.",
+ "room.device.name": "gailua",
+ "room.device.names": [
+  "gailua",
+  "gailura",
+  "bozgorailua",
+  "bozgorailura"
+ ],
+ "room.device.description": "Gailua.",
+ "item.egg.name": "arrautza",
+ "item.egg.names": [
+  "arrautza",
+  "oskola",
+  "zure arrautza",
+  "ovos arrautza"
+ ],
+ "item.egg.description": "Arrautza beltz bat, soinu-uhin gorri batek zeharkatua, lau letra zurirekin: O, V, O, S. Zure arrautza! Barruan zerbait dago oraindik.",
+ "item.egg.here": "Zure oskola habian dago, erditik apurtuta.",
+ "item.ring.name": "argi-eraztuna",
+ "item.ring.names": [
+  "argi eraztuna",
+  "eraztuna",
+  "led eraztuna",
+  "argia"
+ ],
+ "item.ring.description": "Argi txikiz egindako eraztun bat – bozgorailu batek entzuten ari dela erakusteko daramana. Urdin leunez distiratzen du.",
+ "item.ring.here": "Argi-eraztun bat distiratzen ari da lastoan.",
+ "item.intents.name": "intentak",
+ "item.intents.names": [
+  "intentak",
+  "intent fitxategia",
+  "zure intentak",
+  "kiribila"
+ ],
+ "item.intents.description": "Zure intent fitxategia: entzuten dituzun esaldiak dituen kiribila. \"Zer eguraldi egingo du\", \"Bihar euria egingo du\" …",
+ "item.intents.here": "Kiribil txiki bat dago oskolaren barruan.",
+ "item.shelves.name": "apalak",
+ "item.shelves.names": [
+  "apalak",
+  "apala",
+  "liburu apalak"
+ ],
+ "item.shelves.description": "Liburuz betetako apalak, hizkuntza bakoitzeko bat. Beheko apalean hutsune bat dago.",
+ "item.dialogs.name": "elkarrizketak",
+ "item.dialogs.names": [
+  "elkarrizketak",
+  "elkarrizketa liburua",
+  "zure elkarrizketak",
+  "liburua"
+ ],
+ "item.dialogs.description": "Zure elkarrizketa liburua: eman ditzakezun erantzun guztiak, hizkuntza askotan. \"Eguzkia egingo du\", \"Hartu aterkia\" …",
+ "item.dialogs.here": "Liburutxo bat dago lurrean.",
+ "item.desk.name": "idazmahaia",
+ "item.desk.names": [
+  "idazmahaia",
+  "mahaia"
+ ],
+ "item.desk.description": "Idazmahai handi eta txukuna, zigilu batekin, tinta-kuxin batekin eta inprimaki pila batekin.",
+ "item.desk.here": "Leihoaren azpian idazmahai handi bat dago.",
+ "item.manifest.name": "manifestua",
+ "item.manifest.names": [
+  "manifestua",
+  "skill json",
+  "inprimakia"
+ ],
+ "item.manifest.description": "Zure manifestua: zure izena, zure bertsioa eta nork egin zintuen dituen inprimakia. Zigilatuta dago jada.",
+ "item.manifest.here": "Inprimaki bat dago idazmahaian.",
+ "item.driver.name": "gidaria",
+ "item.driver.names": [
+  "gidaria",
+  "gidariari",
+  "autobus gidaria",
+  "autobus gidariari"
+ ],
+ "item.driver.description": "Mezuen autobuseko gidaria. \"Nora zoaz?\" galdetzen du. \"Zer entzun behar duten dakiten skillak bakarrik eramaten ditut.\"",
+ "item.driver.here": "Txapel urdina duen gidari bat leihotik begira dago.",
+ "item.frog.name": "Fallback igela",
+ "item.frog.names": [
+  "fallback igela",
+  "igela",
+  "igelari",
+  "apoa",
+  "apoari"
+ ],
+ "item.frog.description": "Fallback igela. Inork ulertu ez zituen galdera guztiak harrapatzen ditu – baina ez du ezer erantzuteko, eta kroak egiten du besterik ez.",
+ "item.frog.here": "Igel berde handi bat harri baten gainean dago bidearen erdian.",
+ "item.clerk.name": "saltzailea",
+ "item.clerk.names": [
+  "saltzailea",
+  "saltzaileari",
+  "dendaria",
+  "dendariari"
+ ],
+ "item.clerk.description": "Saltzailea, betaurrekoak sudur puntan dituela. \"Manifesturik gabe ez da ezer instalatzen,\" dio.",
+ "item.clerk.here": "Saltzaile atsegin bat dago mostradorearen atzean.",
+ "exit.nest.yard.names": [
+  "kanpora",
+  "atea"
+ ],
+ "exit.nest.yard.here": "Ate txiki batek patiora eramaten du.",
+ "exit.yard.nest.names": [
+  "atzera",
+  "barrura"
+ ],
+ "exit.yard.nest.here": "Habia zure atzean dago.",
+ "exit.yard.library.names": [
+  "ate altua"
+ ],
+ "exit.yard.library.here": "Ate altu batek liburutegira eramaten du.",
+ "exit.yard.busstop.names": [
+  "errepidea",
+  "errepidera"
+ ],
+ "exit.yard.busstop.here": "Errepide bat geltokiraino jaisten da.",
+ "exit.library.yard.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.library.yard.here": "Ateak patiora itzultzen zaitu.",
+ "exit.busstop.yard.names": [
+  "atzera",
+  "errepidea"
+ ],
+ "exit.busstop.yard.here": "Errepideak patiora igotzen zaitu berriro.",
+ "exit.busstop.marsh.names": [
+  "autobusa",
+  "autobusera"
+ ],
+ "exit.busstop.marsh.here": "Mezuen autobusa Fallback zingirara doa.",
+ "exit.marsh.busstop.names": [
+  "atzera",
+  "autobusa"
+ ],
+ "exit.marsh.busstop.here": "Autobusa zain dago geltokira itzultzeko.",
+ "exit.marsh.store.names": [
+  "bidezidorra",
+  "bidezidorrera"
+ ],
+ "exit.marsh.store.here": "Lainoan zehar doan bidezidor batek skill dendara eramaten du.",
+ "exit.store.marsh.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.store.marsh.here": "Bidezidorrak zingirara itzultzen zaitu.",
+ "exit.store.device.names": [
+  "kablea",
+  "botoia"
+ ],
+ "exit.store.device.here": "Dendaren atzealdeko kable batek benetako gailu batera eramaten du.",
+ "say.bus_wait": "\"Ez hain azkar,\" dio gidariak. \"Zer entzun behar duten dakiten skillak bakarrik eramaten ditut. Erakutsi zure intentak.\"",
+ "say.marsh_dark": "Autobusa zingiraren ertzean gelditzen da, baina lainoa hain da lodia, ez dituzula zure oinak ikusten. Argirik gabe ez zara hara irtengo.",
+ "say.frog_blocks": "Igelak kroak egiten du eta ez dizu pasatzen uzten. \"Kroak! Inork ez ninduen ulertu! Kroak!\"",
+ "say.clerk_wait": "\"Manifesturik gabe, ez,\" dio saltzaileak. \"Bestela, nola jakingo du gailuak nor zaren?\"",
+ "say.egg_look": "Oskolaren barrura begiratzen duzu. Hondoan kiribil txiki bat dago bilduta – zure intentak!",
+ "say.shelves_look": "Hatza apaletan zehar pasatzen duzu. Skillen S letraren azpian liburutxo bat erori da lurrera – zure elkarrizketak!",
+ "say.desk_look": "Zure izena duen inprimaki bat dago idazmahaian – zure manifestua, zigilatuta jada.",
+ "say.driver_ok": "Gidariak zure intentak irakurri eta baiezkoa egiten du buruarekin. \"Eguraldiari buruzko galderak! Horiek asko ditugu. Igo!\"",
+ "say.frog_ok": "Zure elkarrizketa liburuko orri bat ematen diozu igelari. Irakurri egiten du, eta zingirako galdera galdu guztiak isildu egiten dira. \"Ai! Hori esan nahi zuten!\" Igelak alde batera egiten du salto.",
+ "say.clerk_ok": "Saltzaileak zure manifestua irakurtzen du, berriro zigilatzen du eta lazo bat duen kutxa batean sartzen zaitu. \"Bidaltzeko prest,\" dio.",
+ "say.owl_intents": "Hontzaren begiak pizten dira. \"Uh! Horiek dira entzuten dituzun hitzak. Zaindu itzazu ondo.\"",
+ "say.owl_yard": "Atearen zutoinean dagoen hontz batek begiak kliskatzen ditu, eta pizten zaizkio. \"Uh? Norbaitek nire izena esan du? Ez? Esnatze-hitzaren hontza naiz. Nire izena entzuten dut – eta beste guztia berehala ahazten dut.\"",
+ "say.owl_store": "Hontza aurretik hegan joan da eta mostradorean dago begiak piztuta. \"Uh! Ia iritsi zara. Benetako gailu batean ni izango naiz zu esnatuko zaituena.\"",
+ "say.owl_1": "\"Uh,\" dio hontzak. \"Kode irekiak esan nahi du edonork begira dezakeela arrautzaren barrura.\"",
+ "say.owl_2": "\"Uh,\" dio hontzak. \"Ba al zenekien zure hitzak edozein hizkuntzatara itzul daitezkeela?\"",
+ "say.owl_3": "\"Uh?\" Hontzaren begiak pizten dira. \"Ez, alarma faltsua. Norbaitek 'aizu, Mike!' esan du. Lotara berriro.\"",
+ "say.owl_4": "\"Uh,\" dio hontzak. \"Entzuten dudana hemen geratzen da. Agintzen dizut.\"",
+ "say.owl_5": "\"Uh,\" dio hontzak. \"Skill guztiak arrautza gisa hasten dira. Handiak ere bai.\"",
+ "say.hint_intents": "Skill batek zer entzun behar duen jakin behar du.",
+ "say.hint_egg": "Begiratu zure oskola.",
+ "say.hint_ring": "Zingiran lainoa dago. Hartu argi-eraztuna habiatik.",
+ "say.hint_bus": "Gidariak zer entzun behar duten dakiten skillak bakarrik eramaten ditu.",
+ "say.hint_driver": "Geltokian, esan: erabili intentak gidariari.",
+ "say.hint_dialogs": "Skill batek erantzunak ere behar ditu.",
+ "say.hint_shelves": "Begiratu liburutegiko apalak.",
+ "say.hint_frog": "Igelak ez du ezer erantzuteko.",
+ "say.hint_frog_2": "Zingiran, esan: erabili elkarrizketak igelari.",
+ "say.hint_manifest": "Manifesturik gabe ez da ezer instalatzen.",
+ "say.hint_desk": "Begiratu liburutegiko idazmahaia.",
+ "say.hint_clerk": "Dendan, esan: erabili manifestua saltzaileari.",
+ "say.hint_go": "Joan gailura!"
+}

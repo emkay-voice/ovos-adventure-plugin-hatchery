@@ -1,0 +1,308 @@
+{
+ "format": 1,
+ "id": "hatchery",
+ "start": "nest",
+ "win": "device",
+ "music": {
+  "style": "country",
+  "tempo": 84,
+  "parts": [
+   "bass",
+   "guitar",
+   "piano"
+  ],
+  "volume": 0.22
+ },
+ "win_music": {
+  "style": "polka",
+  "volume": 0.35
+ },
+ "voices": {
+  "owl": {
+   "picture": "owl_on",
+   "off": "owl_off",
+   "at": [
+    700,
+    20,
+    80
+   ],
+   "rooms": [
+    "nest",
+    "yard",
+    "library",
+    "busstop",
+    "store"
+   ],
+   "chatter": [
+    "owl_1",
+    "owl_2",
+    "owl_3",
+    "owl_4",
+    "owl_5"
+   ],
+   "every": 4
+  }
+ },
+ "rooms": {
+  "nest": {
+   "exits": {
+    "yard": {}
+   }
+  },
+  "yard": {
+   "exits": {
+    "nest": {},
+    "library": {},
+    "busstop": {}
+   }
+  },
+  "library": {
+   "exits": {
+    "yard": {}
+   }
+  },
+  "busstop": {
+   "exits": {
+    "yard": {},
+    "marsh": {
+     "locked": "bus_ok",
+     "locked_say": "bus_wait"
+    }
+   }
+  },
+  "marsh": {
+   "dark": true,
+   "dark_say": "marsh_dark",
+   "exits": {
+    "busstop": {},
+    "store": {
+     "locked": "frog_ok",
+     "locked_say": "frog_blocks"
+    }
+   }
+  },
+  "store": {
+   "exits": {
+    "marsh": {},
+    "device": {
+     "locked": "packed",
+     "locked_say": "clerk_wait"
+    }
+   }
+  },
+  "device": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "egg": {
+   "in": "nest",
+   "at": [
+    300,
+    150,
+    220
+   ]
+  },
+  "ring": {
+   "in": "nest",
+   "take": true,
+   "light": true,
+   "at": [
+    600,
+    370,
+    90
+   ]
+  },
+  "intents": {
+   "in": "nest",
+   "hidden": true,
+   "take": true,
+   "at": [
+    120,
+    370,
+    80
+   ]
+  },
+  "shelves": {
+   "in": "library",
+   "at": [
+    30,
+    110,
+    290
+   ]
+  },
+  "dialogs": {
+   "in": "library",
+   "hidden": true,
+   "take": true,
+   "at": [
+    250,
+    400,
+    80
+   ]
+  },
+  "desk": {
+   "in": "library",
+   "at": [
+    455,
+    270,
+    150
+   ]
+  },
+  "manifest": {
+   "in": "library",
+   "hidden": true,
+   "take": true,
+   "at": [
+    520,
+    285,
+    55
+   ]
+  },
+  "driver": {
+   "in": "busstop",
+   "at": [
+    480,
+    180,
+    200
+   ]
+  },
+  "frog": {
+   "in": "marsh",
+   "at": [
+    350,
+    290,
+    150
+   ]
+  },
+  "clerk": {
+   "in": "store",
+   "at": [
+    325,
+    150,
+    170
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "egg",
+   "unless": "intents_seen",
+   "set": "intents_seen",
+   "show": "intents",
+   "say": "egg_look"
+  },
+  {
+   "take": "intents",
+   "voice": "owl",
+   "say": "owl_intents"
+  },
+  {
+   "look": "shelves",
+   "unless": "dialogs_seen",
+   "set": "dialogs_seen",
+   "show": "dialogs",
+   "say": "shelves_look"
+  },
+  {
+   "look": "desk",
+   "unless": "manifest_seen",
+   "set": "manifest_seen",
+   "show": "manifest",
+   "say": "desk_look"
+  },
+  {
+   "use": "intents",
+   "on": "driver",
+   "unless": "bus_ok",
+   "set": "bus_ok",
+   "say": "driver_ok"
+  },
+  {
+   "use": "dialogs",
+   "on": "frog",
+   "unless": "frog_ok",
+   "set": "frog_ok",
+   "say": "frog_ok"
+  },
+  {
+   "use": "manifest",
+   "on": "clerk",
+   "unless": "packed",
+   "set": "packed",
+   "remove": "manifest",
+   "say": "clerk_ok"
+  },
+  {
+   "go": "yard",
+   "unless": "met_owl",
+   "set": "met_owl",
+   "voice": "owl",
+   "say": "owl_yard"
+  },
+  {
+   "go": "store",
+   "unless": "in_store",
+   "set": "in_store",
+   "voice": "owl",
+   "say": "owl_store"
+  }
+ ],
+ "hints": [
+  {
+   "unless": "has:intents",
+   "say": [
+    "hint_intents",
+    "hint_egg"
+   ]
+  },
+  {
+   "unless": "has:ring",
+   "say": [
+    "hint_ring"
+   ]
+  },
+  {
+   "unless": "bus_ok",
+   "say": [
+    "hint_bus",
+    "hint_driver"
+   ]
+  },
+  {
+   "unless": "has:dialogs",
+   "say": [
+    "hint_dialogs",
+    "hint_shelves"
+   ]
+  },
+  {
+   "unless": "frog_ok",
+   "say": [
+    "hint_frog",
+    "hint_frog_2"
+   ]
+  },
+  {
+   "unless": [
+    "has:manifest",
+    "packed"
+   ],
+   "say": [
+    "hint_manifest",
+    "hint_desk"
+   ]
+  },
+  {
+   "unless": "packed",
+   "say": [
+    "hint_clerk"
+   ]
+  },
+  {
+   "say": [
+    "hint_go"
+   ]
+  }
+ ]
+}

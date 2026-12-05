@@ -1,0 +1,262 @@
+{
+ "title": "L'Incubatrice",
+ "names": [
+  "l'incubatrice",
+  "incubatrice",
+  "l'avventura dell'uovo",
+  "l'avventura ovos"
+ ],
+ "about": "Sei appena nata: una skill vocale nuova di zecca. Trova le tue parole, prendi il bus dei messaggi e fatti installare su un vero dispositivo.",
+ "intro": [
+  "Crac! Crac … crac! Nel guscio compare un buchino, poi un buco grande, e tu ruzzoli fuori in un caldo nido di paglia.",
+  "Sei una skill nuova di zecca, appena uscita dall'uovo. Da qualche parte c'è un dispositivo che ti aspetta – ma prima devi sapere che cosa ascoltare."
+ ],
+ "win": [
+  "La commessa preme un grosso pulsante verde. Fiuu – scivoli giù per un cavo, attraverso un router, fin dentro un piccolo altoparlante sul tavolo di una cucina.",
+  "\"Ehi Emkay, che tempo farà?\" chiede un bambino. E tu sai esattamente cosa rispondere. Sei installata! Ce l'hai fatta!"
+ ],
+ "room.nest.name": "il nido",
+ "room.nest.names": [
+  "nido",
+  "il nido",
+  "nido di paglia"
+ ],
+ "room.nest.description": "Il nido dell'incubatrice: paglia calda, luce morbida e una fila di uova, ognuna una skill che aspetta di schiudersi.",
+ "room.yard.name": "il cortile",
+ "room.yard.names": [
+  "cortile",
+  "il cortile",
+  "l'aia",
+  "aia"
+ ],
+ "room.yard.description": "Il cortile dell'incubatrice. Skill appena nate saltellano tra cartelli che indicano in tutte le direzioni.",
+ "room.library.name": "la biblioteca",
+ "room.library.names": [
+  "biblioteca",
+  "la biblioteca",
+  "biblioteca delle lingue"
+ ],
+ "room.library.description": "La biblioteca delle lingue. Scaffali di parole in tutte le lingue arrivano fino al tetto.",
+ "room.busstop.name": "la fermata",
+ "room.busstop.names": [
+  "fermata",
+  "la fermata",
+  "fermata dell'autobus"
+ ],
+ "room.busstop.description": "La fermata del bus dei messaggi. Un lungo autobus allegro fa le fusa vicino al marciapiede, pieno di messaggi diretti ovunque.",
+ "room.marsh.name": "la palude Fallback",
+ "room.marsh.names": [
+  "palude fallback",
+  "palude",
+  "la palude"
+ ],
+ "room.marsh.description": "La palude Fallback, dove finiscono tutte le domande che nessuno ha capito. Vagano nella nebbia borbottando.",
+ "room.store.name": "il negozio di skill",
+ "room.store.names": [
+  "negozio di skill",
+  "negozio",
+  "il negozio",
+  "bottega",
+  "la bottega"
+ ],
+ "room.store.description": "Il negozio di skill. Skill luccicanti aspettano sugli scaffali, ognuna nella sua scatola, di essere installate.",
+ "room.device.name": "il dispositivo",
+ "room.device.names": [
+  "dispositivo",
+  "il dispositivo",
+  "altoparlante",
+  "l'altoparlante"
+ ],
+ "room.device.description": "Il dispositivo.",
+ "item.egg.name": "l'uovo",
+ "item.egg.names": [
+  "uovo",
+  "l'uovo",
+  "guscio",
+  "il guscio",
+  "il tuo uovo",
+  "l'uovo ovos"
+ ],
+ "item.egg.description": "Un uovo nero attraversato da un'onda sonora rossa, con quattro lettere bianche: O, V, O, S. Il tuo uovo! Dentro c'è ancora qualcosa.",
+ "item.egg.here": "Il tuo guscio è nel nido, spaccato a metà.",
+ "item.ring.name": "l'anello luminoso",
+ "item.ring.names": [
+  "anello luminoso",
+  "l'anello luminoso",
+  "anello",
+  "l'anello",
+  "anello led",
+  "luce",
+  "la luce"
+ ],
+ "item.ring.description": "Un anello di lucine – come quello che porta un altoparlante per mostrare che ascolta. Brilla di un azzurro tenue.",
+ "item.ring.here": "Un anello luminoso brilla nella paglia.",
+ "item.intents.name": "gli intent",
+ "item.intents.names": [
+  "intent",
+  "gli intent",
+  "file intent",
+  "il file intent",
+  "i tuoi intent",
+  "rotolo",
+  "il rotolo"
+ ],
+ "item.intents.description": "Il tuo file degli intent: un rotolo con le frasi che ascolti. \"Che tempo farà\", \"Pioverà domani\" …",
+ "item.intents.here": "Nel guscio c'è un piccolo rotolo.",
+ "item.shelves.name": "gli scaffali",
+ "item.shelves.names": [
+  "scaffali",
+  "gli scaffali",
+  "scaffale",
+  "lo scaffale"
+ ],
+ "item.shelves.description": "Scaffali pieni di libri, uno per ogni lingua. Sullo scaffale più basso c'è un buco.",
+ "item.dialogs.name": "i dialoghi",
+ "item.dialogs.names": [
+  "dialoghi",
+  "i dialoghi",
+  "libro dei dialoghi",
+  "il libro dei dialoghi",
+  "i tuoi dialoghi",
+  "libro",
+  "il libro"
+ ],
+ "item.dialogs.description": "Il tuo libro dei dialoghi: tutte le risposte che puoi dare, in tante lingue. \"Ci sarà il sole\", \"Prendi l'ombrello\" …",
+ "item.dialogs.here": "Un libricino è caduto per terra.",
+ "item.desk.name": "la scrivania",
+ "item.desk.names": [
+  "scrivania",
+  "la scrivania",
+  "tavolo",
+  "il tavolo"
+ ],
+ "item.desk.description": "Una grande scrivania in ordine, con un timbro, un tampone e una pila di moduli.",
+ "item.desk.here": "Sotto la finestra c'è una grande scrivania.",
+ "item.manifest.name": "il manifesto",
+ "item.manifest.names": [
+  "manifesto",
+  "il manifesto",
+  "skill json",
+  "modulo",
+  "il modulo"
+ ],
+ "item.manifest.description": "Il tuo manifesto: un modulo con il tuo nome, la tua versione e chi ti ha creata. È già timbrato.",
+ "item.manifest.here": "Sulla scrivania c'è un modulo.",
+ "item.driver.name": "l'autista",
+ "item.driver.names": [
+  "autista",
+  "l'autista",
+  "conducente",
+  "la conducente"
+ ],
+ "item.driver.description": "L'autista del bus dei messaggi. \"Dove vai?\" chiede. \"Porto solo le skill che sanno che cosa ascoltare.\"",
+ "item.driver.here": "Un'autista con il berretto blu si sporge dal finestrino.",
+ "item.frog.name": "la rana Fallback",
+ "item.frog.names": [
+  "rana fallback",
+  "rana",
+  "la rana",
+  "rospo",
+  "il rospo"
+ ],
+ "item.frog.description": "La rana Fallback. Acchiappa tutte le domande che nessuno ha capito – ma non ha niente con cui rispondere, così gracida e basta.",
+ "item.frog.here": "Una grossa rana verde sta su un sasso in mezzo al sentiero.",
+ "item.clerk.name": "la commessa",
+ "item.clerk.names": [
+  "commessa",
+  "la commessa",
+  "negoziante",
+  "la negoziante"
+ ],
+ "item.clerk.description": "La commessa, con gli occhiali sulla punta del naso. \"Senza manifesto non si installa niente,\" dice.",
+ "item.clerk.here": "Una commessa gentile sta dietro il bancone.",
+ "exit.nest.yard.names": [
+  "fuori",
+  "il cancelletto"
+ ],
+ "exit.nest.yard.here": "Un cancelletto porta fuori, nel cortile.",
+ "exit.yard.nest.names": [
+  "indietro",
+  "dentro"
+ ],
+ "exit.yard.nest.here": "Il nido è proprio dietro di te.",
+ "exit.yard.library.names": [
+  "la porta alta"
+ ],
+ "exit.yard.library.here": "Una porta alta porta in biblioteca.",
+ "exit.yard.busstop.names": [
+  "la strada",
+  "strada"
+ ],
+ "exit.yard.busstop.here": "Una strada scende fino alla fermata.",
+ "exit.library.yard.names": [
+  "indietro",
+  "fuori",
+  "la porta"
+ ],
+ "exit.library.yard.here": "La porta riporta fuori nel cortile.",
+ "exit.busstop.yard.names": [
+  "indietro",
+  "la strada"
+ ],
+ "exit.busstop.yard.here": "La strada risale fino al cortile.",
+ "exit.busstop.marsh.names": [
+  "autobus",
+  "l'autobus",
+  "bus",
+  "il bus"
+ ],
+ "exit.busstop.marsh.here": "Il bus dei messaggi va alla palude Fallback.",
+ "exit.marsh.busstop.names": [
+  "indietro",
+  "l'autobus"
+ ],
+ "exit.marsh.busstop.here": "L'autobus aspetta per riportarti alla fermata.",
+ "exit.marsh.store.names": [
+  "il sentiero",
+  "sentiero"
+ ],
+ "exit.marsh.store.here": "Un sentiero nella nebbia porta al negozio di skill.",
+ "exit.store.marsh.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.store.marsh.here": "Il sentiero riporta nella palude.",
+ "exit.store.device.names": [
+  "il cavo",
+  "cavo",
+  "il pulsante"
+ ],
+ "exit.store.device.here": "Un cavo in fondo al negozio porta a un vero dispositivo.",
+ "say.bus_wait": "\"Non così in fretta,\" dice l'autista. \"Porto solo le skill che sanno che cosa ascoltare. Fammi vedere i tuoi intent.\"",
+ "say.marsh_dark": "L'autobus si ferma al bordo della palude, ma la nebbia è così fitta che non ti vedi i piedi. Senza luce là fuori non ci vai.",
+ "say.frog_blocks": "La rana gracida e non ti lascia passare. \"Cra! Nessuno mi ha capita! Cra!\"",
+ "say.clerk_wait": "\"Non senza manifesto,\" dice la commessa. \"Se no come fa il dispositivo a sapere chi sei?\"",
+ "say.egg_look": "Guardi nel guscio. Arrotolato sul fondo c'è un piccolo rotolo – i tuoi intent!",
+ "say.shelves_look": "Fai scorrere il dito lungo gli scaffali. Sotto la S di Skill un libricino è caduto per terra – i tuoi dialoghi!",
+ "say.desk_look": "Sulla scrivania c'è un modulo con il tuo nome – il tuo manifesto, già timbrato.",
+ "say.driver_ok": "L'autista legge i tuoi intent e annuisce. \"Domande sul meteo! Ne abbiamo un sacco. Sali!\"",
+ "say.frog_ok": "Dai alla rana una pagina del tuo libro dei dialoghi. La legge, e tutte le domande perdute della palude tacciono. \"Oh! Ecco cosa volevano dire!\" La rana salta di lato.",
+ "say.clerk_ok": "La commessa legge il tuo manifesto, lo timbra ancora una volta e ti mette in una scatola con un fiocco. \"Pronta per la spedizione,\" dice.",
+ "say.owl_intents": "Gli occhi della civetta si accendono. \"Uh! Queste sono le parole che ascolti. Tienile strette.\"",
+ "say.owl_yard": "Una civetta sul pilastro del cancello sbatte le palpebre, e i suoi occhi si accendono. \"Uh? Qualcuno ha detto il mio nome? No? Sono la civetta della parola di attivazione. Ascolto il mio nome – e dimentico subito tutto il resto.\"",
+ "say.owl_store": "La civetta è volata avanti e sta sul bancone con gli occhi accesi. \"Uh! Quasi arrivati. Su un vero dispositivo sarò io a svegliarti.\"",
+ "say.owl_1": "\"Uh,\" dice la civetta. \"Open source vuol dire che chiunque può guardare dentro l'uovo.\"",
+ "say.owl_2": "\"Uh,\" dice la civetta. \"Lo sapevi che le tue parole si possono tradurre in tutte le lingue?\"",
+ "say.owl_3": "\"Uh?\" Gli occhi della civetta si accendono. \"No, falso allarme. Qualcuno ha detto 'ehi, Mike!' Torno a dormire.\"",
+ "say.owl_4": "\"Uh,\" dice la civetta. \"Quello che sento resta qui. Promesso.\"",
+ "say.owl_5": "\"Uh,\" dice la civetta. \"Ogni skill comincia come un uovo. Anche le più grandi.\"",
+ "say.hint_intents": "Una skill deve sapere che cosa ascoltare.",
+ "say.hint_egg": "Guarda il tuo guscio.",
+ "say.hint_ring": "Nella palude c'è nebbia. Prendi l'anello luminoso dal nido.",
+ "say.hint_bus": "L'autista porta solo le skill che sanno che cosa ascoltare.",
+ "say.hint_driver": "Alla fermata, di': usa gli intent sull'autista.",
+ "say.hint_dialogs": "Una skill ha bisogno anche di risposte.",
+ "say.hint_shelves": "Guarda gli scaffali della biblioteca.",
+ "say.hint_frog": "La rana non ha niente con cui rispondere.",
+ "say.hint_frog_2": "Nella palude, di': usa i dialoghi sulla rana.",
+ "say.hint_manifest": "Senza manifesto non si installa niente.",
+ "say.hint_desk": "Guarda la scrivania della biblioteca.",
+ "say.hint_clerk": "Nel negozio, di': usa il manifesto sulla commessa.",
+ "say.hint_go": "Vai al dispositivo!"
+}

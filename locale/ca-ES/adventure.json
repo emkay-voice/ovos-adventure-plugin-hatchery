@@ -1,0 +1,260 @@
+{
+ "title": "La Incubadora",
+ "names": [
+  "la incubadora",
+  "incubadora",
+  "l'aventura de l'ou",
+  "l'aventura ovos"
+ ],
+ "about": "Acabes de néixer com una skill de veu nova de trinca. Troba les teves paraules, agafa l'autobús dels missatges i fes que t'instal·lin en un dispositiu de debò.",
+ "intro": [
+  "Crac! Crac … crac! Apareix un foradet a la closca, després un de gros, i caus rodolant a un niu de palla ben calentó.",
+  "Ets una skill nova de trinca, acabada de sortir de l'ou. En algun lloc t'espera un dispositiu – però primer has de saber què has d'escoltar."
+ ],
+ "win": [
+  "La dependenta prem un gran botó verd. Fiuu – baixes per un cable, travesses un router i entres en un altaveu petitó a la taula d'una cuina.",
+  "\"Ei Emkay, quin temps farà?\", pregunta un nen. I tu saps exactament què has de respondre. Ja estàs instal·lada! Ho has aconseguit!"
+ ],
+ "room.nest.name": "el niu",
+ "room.nest.names": [
+  "niu",
+  "el niu",
+  "niu de palla"
+ ],
+ "room.nest.description": "El niu de la incubadora: palla calenta, llum suau i una filera d'ous, cadascun una skill que espera per néixer.",
+ "room.yard.name": "el pati",
+ "room.yard.names": [
+  "pati",
+  "el pati",
+  "corral",
+  "el corral"
+ ],
+ "room.yard.description": "El pati de la incubadora. Skills acabades de néixer salten entre rètols que assenyalen en totes direccions.",
+ "room.library.name": "la biblioteca",
+ "room.library.names": [
+  "biblioteca",
+  "la biblioteca",
+  "biblioteca d'idiomes"
+ ],
+ "room.library.description": "La biblioteca d'idiomes. Prestatges de paraules en tots els idiomes arriben fins al sostre.",
+ "room.busstop.name": "la parada",
+ "room.busstop.names": [
+  "parada",
+  "la parada",
+  "parada de l'autobús"
+ ],
+ "room.busstop.description": "La parada de l'autobús dels missatges. Un autobús llarg i alegre ronca al costat de la vorera, ple de missatges que van arreu.",
+ "room.marsh.name": "l'aiguamoll Fallback",
+ "room.marsh.names": [
+  "aiguamoll fallback",
+  "aiguamoll",
+  "l'aiguamoll",
+  "pantà",
+  "el pantà"
+ ],
+ "room.marsh.description": "L'aiguamoll Fallback, on acaben totes les preguntes que ningú no va entendre. Suren dins la boira, remugant.",
+ "room.store.name": "la botiga de skills",
+ "room.store.names": [
+  "botiga de skills",
+  "botiga",
+  "la botiga"
+ ],
+ "room.store.description": "La botiga de skills. Skills lluents esperen als prestatges, cadascuna a la seva capsa, que les instal·lin.",
+ "room.device.name": "el dispositiu",
+ "room.device.names": [
+  "dispositiu",
+  "el dispositiu",
+  "altaveu",
+  "l'altaveu"
+ ],
+ "room.device.description": "El dispositiu.",
+ "item.egg.name": "l'ou",
+ "item.egg.names": [
+  "ou",
+  "l'ou",
+  "closca",
+  "la closca",
+  "el teu ou",
+  "l'ou ovos"
+ ],
+ "item.egg.description": "Un ou negre travessat per una ona de so vermella, amb quatre lletres blanques: O, V, O, S. El teu propi ou! Encara hi ha alguna cosa a dins.",
+ "item.egg.here": "La teva closca és al niu, partida pel mig.",
+ "item.ring.name": "l'anell de llum",
+ "item.ring.names": [
+  "anell de llum",
+  "l'anell de llum",
+  "anell",
+  "l'anell",
+  "anell led",
+  "llum",
+  "la llum"
+ ],
+ "item.ring.description": "Un anell de llumetes – com el que porta un altaveu per mostrar que escolta. Brilla d'un blau suau.",
+ "item.ring.here": "Un anell de llum brilla a la palla.",
+ "item.intents.name": "els intents",
+ "item.intents.names": [
+  "intents",
+  "els intents",
+  "fitxer d'intents",
+  "el fitxer d'intents",
+  "els teus intents",
+  "rotlle",
+  "el rotlle"
+ ],
+ "item.intents.description": "El teu fitxer d'intents: un rotlle amb les frases que escoltes. \"Quin temps farà\", \"Plourà demà\" …",
+ "item.intents.here": "Hi ha un rotllet dins la closca.",
+ "item.shelves.name": "els prestatges",
+ "item.shelves.names": [
+  "prestatges",
+  "els prestatges",
+  "prestatge",
+  "el prestatge"
+ ],
+ "item.shelves.description": "Prestatges plens de llibres, un per idioma. Al prestatge de baix hi ha un forat.",
+ "item.dialogs.name": "els diàlegs",
+ "item.dialogs.names": [
+  "diàlegs",
+  "els diàlegs",
+  "llibre de diàlegs",
+  "el llibre de diàlegs",
+  "els teus diàlegs",
+  "llibre",
+  "el llibre"
+ ],
+ "item.dialogs.description": "El teu llibre de diàlegs: totes les respostes que pots donar, en molts idiomes. \"Farà sol\", \"Agafa el paraigua\" …",
+ "item.dialogs.here": "Hi ha un llibret a terra.",
+ "item.desk.name": "l'escriptori",
+ "item.desk.names": [
+  "escriptori",
+  "l'escriptori",
+  "taula",
+  "la taula"
+ ],
+ "item.desk.description": "Un escriptori gran i endreçat, amb un segell, un tampó i una pila de formularis.",
+ "item.desk.here": "Sota la finestra hi ha un gran escriptori.",
+ "item.manifest.name": "el manifest",
+ "item.manifest.names": [
+  "manifest",
+  "el manifest",
+  "skill json",
+  "formulari",
+  "el formulari"
+ ],
+ "item.manifest.description": "El teu manifest: un formulari amb el teu nom, la teva versió i qui et va fer. Ja està segellat.",
+ "item.manifest.here": "Hi ha un formulari damunt l'escriptori.",
+ "item.driver.name": "la conductora",
+ "item.driver.names": [
+  "conductora",
+  "la conductora",
+  "conductor",
+  "el conductor"
+ ],
+ "item.driver.description": "La conductora de l'autobús dels missatges. \"On vas?\", pregunta. \"Només porto skills que saben què escoltar.\"",
+ "item.driver.here": "Una conductora amb gorra blava treu el cap per la finestreta.",
+ "item.frog.name": "la granota Fallback",
+ "item.frog.names": [
+  "granota fallback",
+  "granota",
+  "la granota",
+  "gripau",
+  "el gripau"
+ ],
+ "item.frog.description": "La granota Fallback. Atrapa totes les preguntes que ningú no va entendre – però no té res amb què respondre, així que només rauca.",
+ "item.frog.here": "Una gran granota verda seu en una pedra al mig del camí.",
+ "item.clerk.name": "la dependenta",
+ "item.clerk.names": [
+  "dependenta",
+  "la dependenta",
+  "botiguera",
+  "la botiguera"
+ ],
+ "item.clerk.description": "La dependenta, amb les ulleres a la punta del nas. \"Sense manifest no s'instal·la res\", diu.",
+ "item.clerk.here": "Una dependenta amable és darrere el taulell.",
+ "exit.nest.yard.names": [
+  "fora",
+  "la tanca"
+ ],
+ "exit.nest.yard.here": "Una tanca petita dona al pati.",
+ "exit.yard.nest.names": [
+  "enrere",
+  "dins"
+ ],
+ "exit.yard.nest.here": "El niu és just darrere teu.",
+ "exit.yard.library.names": [
+  "la porta alta"
+ ],
+ "exit.yard.library.here": "Una porta alta porta a la biblioteca.",
+ "exit.yard.busstop.names": [
+  "la carretera",
+  "carretera"
+ ],
+ "exit.yard.busstop.here": "Una carretera baixa fins a la parada.",
+ "exit.library.yard.names": [
+  "enrere",
+  "fora",
+  "la porta"
+ ],
+ "exit.library.yard.here": "La porta torna a sortir al pati.",
+ "exit.busstop.yard.names": [
+  "enrere",
+  "la carretera"
+ ],
+ "exit.busstop.yard.here": "La carretera puja de tornada al pati.",
+ "exit.busstop.marsh.names": [
+  "autobús",
+  "l'autobús"
+ ],
+ "exit.busstop.marsh.here": "L'autobús dels missatges va a l'aiguamoll Fallback.",
+ "exit.marsh.busstop.names": [
+  "enrere",
+  "l'autobús"
+ ],
+ "exit.marsh.busstop.here": "L'autobús espera per portar-te de tornada a la parada.",
+ "exit.marsh.store.names": [
+  "el corriol",
+  "corriol"
+ ],
+ "exit.marsh.store.here": "Un corriol entre la boira porta a la botiga de skills.",
+ "exit.store.marsh.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.store.marsh.here": "El corriol torna a l'aiguamoll.",
+ "exit.store.device.names": [
+  "el cable",
+  "cable",
+  "el botó"
+ ],
+ "exit.store.device.here": "Un cable al fons de la botiga porta a un dispositiu de debò.",
+ "say.bus_wait": "\"No tan de pressa\", diu la conductora. \"Només porto skills que saben què escoltar. Ensenya'm els teus intents.\"",
+ "say.marsh_dark": "L'autobús para a la vora de l'aiguamoll, però la boira és tan espessa que no et veus els peus. Sense llum no hi surts.",
+ "say.frog_blocks": "La granota rauca i no et deixa passar. \"Rac! Ningú no em va entendre! Rac!\"",
+ "say.clerk_wait": "\"Sense manifest, no\", diu la dependenta. \"Si no, com sabrà el dispositiu qui ets?\"",
+ "say.egg_look": "Mires dins la closca. Enrotllat al fons hi ha un rotllet – els teus intents!",
+ "say.shelves_look": "Passes el dit pels prestatges. Sota la S de Skills, un llibret ha caigut a terra – els teus diàlegs!",
+ "say.desk_look": "Damunt l'escriptori hi ha un formulari amb el teu nom – el teu manifest, ja segellat.",
+ "say.driver_ok": "La conductora llegeix els teus intents i fa que sí. \"Preguntes del temps! D'aquestes en tenim moltes. Puja!\"",
+ "say.frog_ok": "Dones a la granota una pàgina del teu llibre de diàlegs. La llegeix, i totes les preguntes perdudes de l'aiguamoll callen. \"Oh! Era això el que volien dir!\" La granota salta a un costat.",
+ "say.clerk_ok": "La dependenta llegeix el teu manifest, el torna a segellar i et posa en una capsa amb un llaç. \"A punt per enviar\", diu.",
+ "say.owl_intents": "Els ulls del mussol s'encenen. \"Uh! Aquestes són les paraules que escoltes. Guarda-les bé.\"",
+ "say.owl_yard": "Un mussol al pal de la tanca parpelleja, i els seus ulls s'encenen. \"Uh? Algú ha dit el meu nom? No? Soc el mussol de la paraula d'activació. Escolto el meu nom – i oblido tota la resta a l'instant.\"",
+ "say.owl_store": "El mussol s'ha avançat i és al taulell amb els ulls encesos. \"Uh! Gairebé hi ets. En un dispositiu de debò seré jo qui et desperti.\"",
+ "say.owl_1": "\"Uh\", diu el mussol. \"Codi obert vol dir que tothom pot mirar dins l'ou.\"",
+ "say.owl_2": "\"Uh\", diu el mussol. \"Sabies que les teves paraules es poden traduir a qualsevol idioma?\"",
+ "say.owl_3": "\"Uh?\" Els ulls del mussol s'encenen. \"No, falsa alarma. Algú ha dit 'ei, Mike!'. A dormir una altra vegada.\"",
+ "say.owl_4": "\"Uh\", diu el mussol. \"El que sento es queda aquí. T'ho prometo.\"",
+ "say.owl_5": "\"Uh\", diu el mussol. \"Totes les skills comencen sent un ou. Fins i tot les grans.\"",
+ "say.hint_intents": "Una skill ha de saber què ha d'escoltar.",
+ "say.hint_egg": "Mira la teva closca.",
+ "say.hint_ring": "A l'aiguamoll hi ha boira. Agafa l'anell de llum del niu.",
+ "say.hint_bus": "La conductora només porta skills que saben què escoltar.",
+ "say.hint_driver": "A la parada, digues: fes servir els intents a la conductora.",
+ "say.hint_dialogs": "Una skill també necessita respostes.",
+ "say.hint_shelves": "Mira els prestatges de la biblioteca.",
+ "say.hint_frog": "La granota no té res amb què respondre.",
+ "say.hint_frog_2": "A l'aiguamoll, digues: fes servir els diàlegs a la granota.",
+ "say.hint_manifest": "Sense manifest no s'instal·la res.",
+ "say.hint_desk": "Mira l'escriptori de la biblioteca.",
+ "say.hint_clerk": "A la botiga, digues: fes servir el manifest a la dependenta.",
+ "say.hint_go": "Ves al dispositiu!"
+}

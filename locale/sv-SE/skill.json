@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pip_spec": "ovos-adventure-plugin-hatchery",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kläckeriet",
+  "description": "Du har just kläckts som en helt ny röstskill. Hitta dina ord, hinn med Message-bussen och bli installerad på en riktig enhet.",
+  "examples": [
+    "spela Kläckeriet",
+    "ta ljusringen",
+    "titta på ägget",
+    "ta intenterna",
+    "hjälp"
+  ],
+  "tags": [
+    "emkay",
+    "äventyr",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

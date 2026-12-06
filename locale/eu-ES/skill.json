@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pip_spec": "ovos-adventure-plugin-hatchery",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Txitoldegia",
+  "description": "Ahots-skill berri-berri gisa jaio berri zara. Aurkitu zure hitzak, hartu mezuen autobusa eta lortu benetako gailu batean instalatzea.",
+  "examples": [
+    "jolastu Txitoldegia",
+    "hartu argi eraztuna",
+    "begiratu arrautza",
+    "hartu intentak",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

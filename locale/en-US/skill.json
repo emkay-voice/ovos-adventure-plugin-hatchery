@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pip_spec": "ovos-adventure-plugin-hatchery",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "The Hatchery",
+  "description": "You have just hatched as a brand new voice skill. Find your words, catch the Message Bus and get installed on a real device.",
+  "examples": [
+    "play The Hatchery",
+    "take the light ring",
+    "look at the egg",
+    "take the intents",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

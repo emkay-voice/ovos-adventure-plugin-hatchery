@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pip_spec": "ovos-adventure-plugin-hatchery",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A Incubadora",
+  "description": "Acabas de nacer coma unha skill de voz novíña. Atopa as túas palabras, colle o autobús das mensaxes e fai que te instalen nun dispositivo de verdade.",
+  "examples": [
+    "xoga a A Incubadora",
+    "colle o anel de luz",
+    "mira o ovo",
+    "colle os intents",
+    "axuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "xogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

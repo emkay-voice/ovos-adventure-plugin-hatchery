@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pip_spec": "ovos-adventure-plugin-hatchery",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "De Broederij",
+  "description": "Je bent net uitgekomen als gloednieuwe spraakskill. Vind je woorden, haal de Message-bus en laat je installeren op een echt apparaat.",
+  "examples": [
+    "speel De Broederij",
+    "pak de lichtring",
+    "bekijk het ei",
+    "pak de intents",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

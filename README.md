@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#B9770E' width='50' height='50' style='vertical-align:bottom'/> The Hatchery
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png' card_color='#B9770E' width='50' height='50' style='vertical-align:bottom'/> The Hatchery
 
 **Hatch as a brand new voice skill – and find your way onto a real device.** A voice adventure for
 [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure), in honour of

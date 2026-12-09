@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-hatchery"
-version = "0.1.0"
+version = "0.1.1"
 description = "The Hatchery: a voice adventure for ovos-skill-adventure - hatch as a brand new OVOS skill, find your intents and dialogs, ride the Message Bus and get installed. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}
